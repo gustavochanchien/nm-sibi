@@ -1,0 +1,225 @@
+{
+  "total_modules": 13,
+  "total_cubes_queued": 2370,
+  "ready_cubes": 6,
+  "total_cube_observations": 5278,
+  "last_freshness_check": {
+    "id": 2,
+    "checked_at": "2026-12-24T16:26:10.649122+00:00",
+    "layer1_changed": 0,
+    "layer2_modules_changed": 0,
+    "summary": "Up to date (153 indicators, 13 IBIS-Q modules verified)",
+    "details_json": "{\"layer1\": {\"checked\": 153, \"changed\": [], \"added\": []}, \"layer2\": {\"checked_modules\": 13, \"changed_modules\": []}}"
+  },
+  "modules": [
+    {
+      "module_key": "acs",
+      "title": "ACS Socioeconomic / Census",
+      "selection_url": "https://ibis.doh.nm.gov/query/selection/acs/_ACSSelection.html",
+      "builder_count": 81,
+      "max_year": "",
+      "needs_update": false,
+      "update_reason": ""
+    },
+    {
+      "module_key": "birth",
+      "title": "Births (Natality)",
+      "selection_url": "https://ibis.doh.nm.gov/query/selection/birth/_BirthSelection.html",
+      "builder_count": 21,
+      "max_year": "2025",
+      "needs_update": false,
+      "update_reason": ""
+    },
+    {
+      "module_key": "brfss",
+      "title": "Adult BRFSS Survey",
+      "selection_url": "https://ibis.doh.nm.gov/query/selection/brfss/_BRFSSSelection11_.html",
+      "builder_count": 137,
+      "max_year": "2023",
+      "needs_update": false,
+      "update_reason": ""
+    },
+    {
+      "module_key": "cancer",
+      "title": "Cancer Registry",
+      "selection_url": "https://ibis.doh.nm.gov/query/selection/cancer/_CancerSelection.html",
+      "builder_count": 5,
+      "max_year": "2019-2023",
+      "needs_update": false,
+      "update_reason": ""
+    },
+    {
+      "module_key": "ed",
+      "title": "Emergency Department Visits",
+      "selection_url": "https://ibis.doh.nm.gov/query/selection/ed/_EDSelection.html",
+      "builder_count": 54,
+      "max_year": "2024",
+      "needs_update": false,
+      "update_reason": ""
+    },
+    {
+      "module_key": "hidd",
+      "title": "Hospital Inpatient Discharges",
+      "selection_url": "https://ibis.doh.nm.gov/query/selection/hidd/_HIDDSelection.html",
+      "builder_count": 36,
+      "max_year": "2025",
+      "needs_update": false,
+      "update_reason": ""
+    },
+    {
+      "module_key": "idepi",
+      "title": "Infectious Diseases",
+      "selection_url": "https://ibis.doh.nm.gov/query/selection/idepi/_IDEpiSelection.html",
+      "builder_count": 0,
+      "max_year": "",
+      "needs_update": false,
+      "update_reason": ""
+    },
+    {
+      "module_key": "infmort",
+      "title": "Infant Mortality",
+      "selection_url": "https://ibis.doh.nm.gov/query/selection/infmort/_InfMortSelection.html",
+      "builder_count": 4,
+      "max_year": "2025",
+      "needs_update": false,
+      "update_reason": ""
+    },
+    {
+      "module_key": "matMorb",
+      "title": "Severe Maternal Morbidity",
+      "selection_url": "https://ibis.doh.nm.gov/query/selection/matMorb/_MatMorbSelection.html",
+      "builder_count": 12,
+      "max_year": "2021",
+      "needs_update": false,
+      "update_reason": ""
+    },
+    {
+      "module_key": "mort",
+      "title": "Mortality (Deaths)",
+      "selection_url": "https://ibis.doh.nm.gov/query/selection/mort/_MortSelection.html",
+      "builder_count": 62,
+      "max_year": "2025",
+      "needs_update": false,
+      "update_reason": ""
+    },
+    {
+      "module_key": "pop",
+      "title": "Population Estimates",
+      "selection_url": "https://ibis.doh.nm.gov/query/selection/pop/_PopSelection.html",
+      "builder_count": 6,
+      "max_year": "2025",
+      "needs_update": false,
+      "update_reason": ""
+    },
+    {
+      "module_key": "prams",
+      "title": "PRAMS Maternal Survey",
+      "selection_url": "https://ibis.doh.nm.gov/query/selection/prams/_PRAMSSelection.html",
+      "builder_count": 71,
+      "max_year": "2019",
+      "needs_update": false,
+      "update_reason": ""
+    },
+    {
+      "module_key": "yrrs",
+      "title": "Youth Risk & Resiliency (YRRS)",
+      "selection_url": "https://ibis.doh.nm.gov/query/selection/yrrs/_YRRSSelection.html",
+      "builder_count": 105,
+      "max_year": "2017",
+      "needs_update": false,
+      "update_reason": ""
+    }
+  ],
+  "cubes": [
+    {
+      "cube_id": "birth/BirthCntyPop/BirthRate.html::cnty_year",
+      "slug": "birth_birthcntypop_birthrate_html_cnty_year",
+      "module_key": "birth",
+      "title": "Birth Data - Crude Birth Rate",
+      "slice_name": "cnty_year",
+      "slice_label": "County \u00d7 Year (2000\u2013Present)",
+      "rows": 884,
+      "unit_label": "births per 1,000",
+      "short_unit": "per 1k",
+      "rate_base": 1000,
+      "higher_is_better": false,
+      "builder_url": "https://ibis.doh.nm.gov/query/builder/birth/BirthCntyPop/BirthRate.html",
+      "fetched_at": "2026-12-24T04:38:22.085521+00:00"
+    },
+    {
+      "cube_id": "birth/BirthCntyPop/FertRate.html::cnty_year",
+      "slug": "birth_birthcntypop_fertrate_html_cnty_year",
+      "module_key": "birth",
+      "title": "Birth Data - Age-specific Birth Rate",
+      "slice_name": "cnty_year",
+      "slice_label": "County \u00d7 Year (2000\u2013Present)",
+      "rows": 884,
+      "unit_label": "births per 1,000",
+      "short_unit": "per 1k",
+      "rate_base": 1000,
+      "higher_is_better": false,
+      "builder_url": "https://ibis.doh.nm.gov/query/builder/birth/BirthCntyPop/FertRate.html",
+      "fetched_at": "2026-12-24T04:38:37.788522+00:00"
+    },
+    {
+      "cube_id": "birth/BirthCntyPreterm/PretermAll.html::cnty_year",
+      "slug": "birth_birthcntypreterm_pretermall_html_cnty_year",
+      "module_key": "birth",
+      "title": "Birth Data - Pre-Term Births (less than 37 weeks)",
+      "slice_name": "cnty_year",
+      "slice_label": "County \u00d7 Year (2000\u2013Present)",
+      "rows": 884,
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "builder_url": "https://ibis.doh.nm.gov/query/builder/birth/BirthCntyPreterm/PretermAll.html",
+      "fetched_at": "2026-12-24T16:25:19.647606+00:00"
+    },
+    {
+      "cube_id": "birth/BirthCntyPreterm/PretermVery.html::cnty_year",
+      "slug": "birth_birthcntypreterm_pretermvery_html_cnty_year",
+      "module_key": "birth",
+      "title": "Birth Data - Very Pre-Term Births (less than 32 weeks)",
+      "slice_name": "cnty_year",
+      "slice_label": "County \u00d7 Year (2000\u2013Present)",
+      "rows": 884,
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "builder_url": "https://ibis.doh.nm.gov/query/builder/birth/BirthCntyPreterm/PretermVery.html",
+      "fetched_at": "2026-12-24T16:25:39.649108+00:00"
+    },
+    {
+      "cube_id": "mort/Indicator/Alcohol.html::cnty_year",
+      "slug": "mort_indicator_alcohol_html_cnty_year",
+      "module_key": "mort",
+      "title": "Mortality Indicators - Alcohol-related Death Rates, Age-adjusted",
+      "slice_name": "cnty_year",
+      "slice_label": "County \u00d7 Year (2000\u2013Present)",
+      "rows": 884,
+      "unit_label": "deaths per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "builder_url": "https://ibis.doh.nm.gov/query/builder/mort/Indicator/Alcohol.html",
+      "fetched_at": "2026-12-24T20:07:31.930946+00:00"
+    },
+    {
+      "cube_id": "pop/PopCnty/Count.html::cnty_year",
+      "slug": "pop_popcnty_count_html_cnty_year",
+      "module_key": "pop",
+      "title": "Estimated Population Counts by County - Population Count",
+      "slice_name": "cnty_year",
+      "slice_label": "County \u00d7 Year (2000\u2013Present)",
+      "rows": 858,
+      "unit_label": "residents",
+      "short_unit": "residents",
+      "rate_base": 1,
+      "higher_is_better": false,
+      "builder_url": "https://ibis.doh.nm.gov/query/builder/pop/PopCnty/Count.html",
+      "fetched_at": "2026-12-24T20:07:41.649480+00:00"
+    }
+  ]
+}

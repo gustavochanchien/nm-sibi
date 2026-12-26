@@ -1,0 +1,26 @@
+# Dependencies & build output
+node_modules/
+dist/
+.venv/
+venv/
+
+# Local runtime & harvester state (compiled static shards live in public/data/)
+data/*.sqlite*
+data/parquet/
+data/relay_cache/
+data/harvester_status.json
+data/harvester_status.tmp
+data/rate_limit_calibration.json
+
+# Firebase / environment
+.firebase/
+.env
+.env.*
+
+# Test & Python caches
+test-results/
+playwright-report/
+.pytest_cache/
+__pycache__/
+*.pyc
+*.log

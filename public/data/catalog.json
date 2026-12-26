@@ -1,0 +1,3862 @@
+{
+  "source": "NM-IBIS (https://ibis.doh.nm.gov/)",
+  "total_indicators": 153,
+  "ready_indicators": 132,
+  "total_views": 870,
+  "harvested_views": 870,
+  "indicators": [
+    {
+      "name": "AlcoholRelatedDthLiver",
+      "title": "Alcohol - Alcohol-Related Chronic Liver Disease Deaths",
+      "org_unit": "Substance Use Epidemiology",
+      "data_sources": [
+        "Death Certificate Data",
+        "Centers for Disease Control and Prevention, National Center for Health Statistics"
+      ],
+      "published_date": "09/05/2025",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/AlcoholRelatedDthLiver.html",
+      "measure_title": "deaths per 100,000",
+      "unit_label": "deaths per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "binge cirrhosis drinking dwi liver substance",
+      "total_views": 3,
+      "harvested_views": 3,
+      "dimensions": [
+        "county",
+        "raceth",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "AlcoholRelatedDth",
+      "title": "Alcohol - Alcohol-Related Death",
+      "org_unit": "Substance Use Epidemiology",
+      "data_sources": [
+        "Death Certificate Data",
+        "Centers for Disease Control and Prevention, National Center for Health Statistics",
+        "CDC WONDER Online"
+      ],
+      "published_date": "09/05/2025",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/AlcoholRelatedDth.html",
+      "measure_title": "deaths per 100,000",
+      "unit_label": "deaths per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "binge cirrhosis drinking dwi liver substance",
+      "total_views": 4,
+      "harvested_views": 4,
+      "dimensions": [
+        "county",
+        "raceth",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "AlcoholRelatedDthChronic",
+      "title": "Alcohol - Alcohol-related Chronic Disease Deaths",
+      "org_unit": "Substance Use Epidemiology",
+      "data_sources": [
+        "Death Certificate Data",
+        "Centers for Disease Control and Prevention, National Center for Health Statistics"
+      ],
+      "published_date": "09/05/2025",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/AlcoholRelatedDthChronic.html",
+      "measure_title": "deaths per 100,000",
+      "unit_label": "deaths per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "binge cirrhosis drinking dwi liver substance",
+      "total_views": 4,
+      "harvested_views": 4,
+      "dimensions": [
+        "county",
+        "raceth",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "AlcoholRelatedDthInjury",
+      "title": "Alcohol - Alcohol-related Injury Deaths",
+      "org_unit": "Substance Use Epidemiology",
+      "data_sources": [
+        "Death Certificate Data",
+        "Centers for Disease Control and Prevention, National Center for Health Statistics"
+      ],
+      "published_date": "09/05/2025",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/AlcoholRelatedDthInjury.html",
+      "measure_title": "deaths per 100,000",
+      "unit_label": "deaths per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "binge cirrhosis drinking dwi liver substance",
+      "total_views": 4,
+      "harvested_views": 4,
+      "dimensions": [
+        "county",
+        "raceth",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "AlcoholRelatedDthMVC",
+      "title": "Alcohol - Alcohol-related Motor Vehicle Traffic Crash (MVTC) Death",
+      "org_unit": "Substance Use Epidemiology",
+      "data_sources": [
+        "Death Certificate Data",
+        "Centers for Disease Control and Prevention, National Center for Health Statistics"
+      ],
+      "published_date": "04/08/2022",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/AlcoholRelatedDthMVC.html",
+      "measure_title": "deaths per 100,000",
+      "unit_label": "deaths per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "binge cirrhosis drinking dwi liver substance",
+      "total_views": 1,
+      "harvested_views": 1,
+      "dimensions": [
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "ACSCondED",
+      "title": "Ambulatory Care Sensitive Conditions Emergency Department Visits",
+      "org_unit": "Health Systems Epidemiology Program",
+      "data_sources": [
+        "Emergency Department (ED) dataset"
+      ],
+      "published_date": "11/27/2020",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/ACSCondED.html",
+      "measure_title": "ED visits per 100,000",
+      "unit_label": "ED visits per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "emergency room er visits hospitalization preventable primary care",
+      "total_views": 9,
+      "harvested_views": 9,
+      "dimensions": [
+        "county",
+        "region",
+        "urban_rural"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "ACSCondHosp",
+      "title": "Ambulatory Care Sensitive Conditions Hospitalization",
+      "org_unit": "Health Systems Epidemiology Program",
+      "data_sources": [
+        "Hospital Inpatient Discharge Data (HIDD)"
+      ],
+      "published_date": "11/27/2020",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/ACSCondHosp.html",
+      "measure_title": "hospitalizations per 100,000",
+      "unit_label": "hospitalizations per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "emergency room er visits hospitalization preventable primary care",
+      "total_views": 9,
+      "harvested_views": 9,
+      "dimensions": [
+        "county",
+        "region",
+        "urban_rural"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "LowBirthWt",
+      "title": "Birth Outcomes - Low Birthweight",
+      "org_unit": "Maternal/Child Health Epidemiology Program",
+      "data_sources": [
+        "Birth Certificate Data",
+        "Centers for Disease Control and Prevention, National Center for Health Statistics",
+        "CDC WONDER Online"
+      ],
+      "published_date": "04/29/2021",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/LowBirthWt.html",
+      "measure_title": "births per 100,000",
+      "unit_label": "births per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "baby infant maternal ob pregnancy prenatal teen",
+      "total_views": 9,
+      "harvested_views": 0,
+      "dimensions": [],
+      "is_ready": false
+    },
+    {
+      "name": "CancerDeathBre",
+      "title": "Cancer Deaths - Breast Cancer",
+      "org_unit": "Cancer Prevention and Control Section",
+      "data_sources": [
+        "Death Certificate Data",
+        "CDC WONDER Online"
+      ],
+      "published_date": "02/17/2020",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/CancerDeathBre.html",
+      "measure_title": "deaths per 100,000",
+      "unit_label": "deaths per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "mammogram oncology screening tumor",
+      "total_views": 7,
+      "harvested_views": 7,
+      "dimensions": [
+        "age",
+        "county",
+        "other",
+        "raceth",
+        "region",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "CancerDeathCervix",
+      "title": "Cancer Deaths - Cervical Cancer",
+      "org_unit": "Cancer Prevention and Control Section",
+      "data_sources": [
+        "Death Certificate Data",
+        "CDC WONDER Online"
+      ],
+      "published_date": "02/17/2020",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/CancerDeathCervix.html",
+      "measure_title": "deaths per 100,000",
+      "unit_label": "deaths per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "mammogram oncology screening tumor",
+      "total_views": 7,
+      "harvested_views": 7,
+      "dimensions": [
+        "age",
+        "county",
+        "other",
+        "raceth",
+        "region",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "CancerDeathColoRec",
+      "title": "Cancer Deaths - Colorectal Cancer",
+      "org_unit": "Cancer Prevention and Control Section",
+      "data_sources": [
+        "Death Certificate Data",
+        "CDC WONDER Online"
+      ],
+      "published_date": "02/17/2020",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/CancerDeathColoRec.html",
+      "measure_title": "deaths per 100,000",
+      "unit_label": "deaths per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "mammogram oncology screening tumor",
+      "total_views": 8,
+      "harvested_views": 8,
+      "dimensions": [
+        "age",
+        "county",
+        "other",
+        "raceth",
+        "region",
+        "sex",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "CancerDeathLung",
+      "title": "Cancer Deaths - Lung Cancer",
+      "org_unit": "Cancer Prevention and Control Section",
+      "data_sources": [
+        "Death Certificate Data",
+        "CDC WONDER Online"
+      ],
+      "published_date": "02/17/2020",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/CancerDeathLung.html",
+      "measure_title": "deaths per 100,000",
+      "unit_label": "deaths per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "mammogram oncology screening tumor",
+      "total_views": 10,
+      "harvested_views": 10,
+      "dimensions": [
+        "age",
+        "county",
+        "other",
+        "raceth",
+        "region",
+        "sex",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "CancerDeathMelanoma",
+      "title": "Cancer Deaths - Melanoma",
+      "org_unit": "Cancer Prevention and Control Section",
+      "data_sources": [
+        "Death Certificate Data",
+        "CDC WONDER Online"
+      ],
+      "published_date": "10/05/2021",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/CancerDeathMelanoma.html",
+      "measure_title": "deaths per 100,000",
+      "unit_label": "deaths per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "mammogram oncology screening tumor",
+      "total_views": 4,
+      "harvested_views": 4,
+      "dimensions": [
+        "other",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "CancerDeath",
+      "title": "Cancer Deaths - Overall",
+      "org_unit": "Cancer Prevention and Control Section",
+      "data_sources": [
+        "Death Certificate Data",
+        "CDC WONDER Online"
+      ],
+      "published_date": "10/05/2021",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/CancerDeath.html",
+      "measure_title": "deaths per 100,000",
+      "unit_label": "deaths per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "mammogram oncology screening tumor",
+      "total_views": 2,
+      "harvested_views": 2,
+      "dimensions": [
+        "other",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "CancerDeathProstate",
+      "title": "Cancer Deaths - Prostate Cancer",
+      "org_unit": "Cancer Prevention and Control Section",
+      "data_sources": [
+        "Death Certificate Data",
+        "CDC WONDER Online"
+      ],
+      "published_date": "01/07/2019",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/CancerDeathProstate.html",
+      "measure_title": "deaths per 100,000",
+      "unit_label": "deaths per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "mammogram oncology screening tumor",
+      "total_views": 7,
+      "harvested_views": 2,
+      "dimensions": [
+        "other",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "CancerIncidCervix",
+      "title": "Cancer Incidence - Cervical Cancer",
+      "org_unit": "Cancer Prevention and Control Section",
+      "data_sources": [
+        "CDC WONDER Online",
+        "New Mexico Tumor Registry"
+      ],
+      "published_date": "01/03/2019",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/CancerIncidCervix.html",
+      "measure_title": "cases per 100,000",
+      "unit_label": "cases per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "mammogram oncology screening tumor",
+      "total_views": 7,
+      "harvested_views": 7,
+      "dimensions": [
+        "age",
+        "county",
+        "other",
+        "raceth",
+        "region",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "CancerIncidColoRec",
+      "title": "Cancer Incidence - Colorectal Cancer",
+      "org_unit": "Cancer Prevention and Control Section",
+      "data_sources": [
+        "CDC WONDER Online",
+        "New Mexico Tumor Registry"
+      ],
+      "published_date": "01/03/2019",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/CancerIncidColoRec.html",
+      "measure_title": "cases per 100,000",
+      "unit_label": "cases per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "mammogram oncology screening tumor",
+      "total_views": 8,
+      "harvested_views": 8,
+      "dimensions": [
+        "age",
+        "county",
+        "other",
+        "raceth",
+        "region",
+        "sex",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "CancerIncidProstate",
+      "title": "Cancer Incidence - Prostate Cancer",
+      "org_unit": "Cancer Prevention and Control Section",
+      "data_sources": [
+        "CDC WONDER Online",
+        "New Mexico Tumor Registry"
+      ],
+      "published_date": "01/07/2019",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/CancerIncidProstate.html",
+      "measure_title": "cases per 100,000",
+      "unit_label": "cases per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "mammogram oncology screening tumor",
+      "total_views": 7,
+      "harvested_views": 7,
+      "dimensions": [
+        "age",
+        "county",
+        "other",
+        "raceth",
+        "region",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "CancerScrColoRec",
+      "title": "Cancer Screening - Colorectal Cancer Screening",
+      "org_unit": "Cancer Prevention and Control Section",
+      "data_sources": [
+        "Behavioral Risk Factor Surveillance System Survey (BRFSS)",
+        "Behavioral Risk Factor Surveillance System (BRFSS), CDC"
+      ],
+      "published_date": "10/15/2023",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/CancerScrColoRec.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": true,
+      "keywords": "mammogram oncology screening tumor",
+      "total_views": 11,
+      "harvested_views": 11,
+      "dimensions": [
+        "age",
+        "county",
+        "other",
+        "raceth",
+        "region",
+        "sex",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "CancerScrMammo",
+      "title": "Cancer Screening - Mammography",
+      "org_unit": "Population and Community Health Bureau",
+      "data_sources": [
+        "Behavioral Risk Factor Surveillance System Survey (BRFSS)",
+        "Behavioral Risk Factor Surveillance System (BRFSS), CDC",
+        "Chronic Disease Indicators BRFSS Data"
+      ],
+      "published_date": "10/15/2023",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/CancerScrMammo.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": true,
+      "keywords": "mammogram oncology screening tumor",
+      "total_views": 11,
+      "harvested_views": 11,
+      "dimensions": [
+        "age",
+        "county",
+        "other",
+        "raceth",
+        "region",
+        "sex",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "CancerScrPap",
+      "title": "Cancer Screening - Pap Test",
+      "org_unit": "Cancer Prevention and Control Section",
+      "data_sources": [
+        "Behavioral Risk Factor Surveillance System Survey (BRFSS)",
+        "Behavioral Risk Factor Surveillance System (BRFSS), CDC"
+      ],
+      "published_date": "10/15/2023",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/CancerScrPap.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": true,
+      "keywords": "mammogram oncology screening tumor",
+      "total_views": 9,
+      "harvested_views": 9,
+      "dimensions": [
+        "age",
+        "county",
+        "other",
+        "raceth",
+        "region",
+        "sex",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "DiabPrevl",
+      "title": "Diabetes (Diagnosed) Prevalence",
+      "org_unit": "Diabetes Prevention and Control Program",
+      "data_sources": [
+        "Behavioral Risk Factor Surveillance System Survey (BRFSS)",
+        "Chronic Disease Indicators BRFSS Data"
+      ],
+      "published_date": "05/09/2022",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/DiabPrevl.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "a1c blood sugar chronic diabetes",
+      "total_views": 8,
+      "harvested_views": 8,
+      "dimensions": [
+        "county",
+        "other",
+        "raceth",
+        "sex",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "DiabPrePrevl",
+      "title": "Diabetes - Diagnosed Pre-diabetes Prevalence",
+      "org_unit": "Diabetes Prevention and Control Program",
+      "data_sources": [
+        "Behavioral Risk Factor Surveillance System Survey (BRFSS)",
+        "Chronic Disease Indicators BRFSS Data"
+      ],
+      "published_date": "05/09/2022",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/DiabPrePrevl.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "a1c blood sugar chronic diabetes",
+      "total_views": 8,
+      "harvested_views": 8,
+      "dimensions": [
+        "county",
+        "other",
+        "raceth",
+        "sex",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "DiabDeath",
+      "title": "Diabetes Deaths",
+      "org_unit": "Diabetes Prevention and Control Program",
+      "data_sources": [
+        "Death Certificate Data",
+        "CDC WONDER Online"
+      ],
+      "published_date": "05/19/2022",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/DiabDeath.html",
+      "measure_title": "deaths per 100,000",
+      "unit_label": "deaths per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "a1c blood sugar chronic diabetes",
+      "total_views": 10,
+      "harvested_views": 9,
+      "dimensions": [
+        "county",
+        "other",
+        "raceth",
+        "sex",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "DiabHosp",
+      "title": "Diabetes Hospitalization",
+      "org_unit": "Diabetes Prevention and Control Program",
+      "data_sources": [
+        "Healthcare Cost and Utilization Project (HCUP)",
+        "Hospital Inpatient Discharge Data (HIDD)"
+      ],
+      "published_date": "02/17/2020",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/DiabHosp.html",
+      "measure_title": "hospitalizations per 10,000",
+      "unit_label": "hospitalizations per 10,000",
+      "short_unit": "per 10k",
+      "rate_base": 10000,
+      "higher_is_better": false,
+      "keywords": "a1c blood sugar chronic diabetes",
+      "total_views": 8,
+      "harvested_views": 8,
+      "dimensions": [
+        "age",
+        "county",
+        "region",
+        "sex",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "DrugOverdoseDth",
+      "title": "Drug Overdose Deaths",
+      "org_unit": "Substance Use Epidemiology",
+      "data_sources": [
+        "Death Certificate Data",
+        "CDC WONDER Online"
+      ],
+      "published_date": "09/17/2025",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/DrugOverdoseDth.html",
+      "measure_title": "deaths per 100,000",
+      "unit_label": "deaths per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "fentanyl heroin meth opioid overdose poisoning substance",
+      "total_views": 4,
+      "harvested_views": 4,
+      "dimensions": [
+        "county",
+        "other",
+        "raceth",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "InjuryFirearmDeath",
+      "title": "Injury - Firearm Injury Deaths",
+      "org_unit": "Injury Epidemiology",
+      "data_sources": [
+        "Death Certificate Data",
+        "CDC WONDER Online"
+      ],
+      "published_date": "10/10/2023",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/InjuryFirearmDeath.html",
+      "measure_title": "deaths per 100,000",
+      "unit_label": "deaths per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "gun homicide injury violence",
+      "total_views": 11,
+      "harvested_views": 10,
+      "dimensions": [
+        "age",
+        "county",
+        "other",
+        "raceth",
+        "region",
+        "sex",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "LifeExpect65",
+      "title": "Life Expectancy from Age 65",
+      "org_unit": "Community Health Assessment Program",
+      "data_sources": [
+        "Death Certificate Data",
+        "Centers for Disease Control and Prevention, National Center for Health Statistics"
+      ],
+      "published_date": "12/06/2025",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/LifeExpect65.html",
+      "measure_title": "years of life expectancy",
+      "unit_label": "years of life expectancy",
+      "short_unit": "yrs",
+      "rate_base": 1,
+      "higher_is_better": true,
+      "keywords": "",
+      "total_views": 7,
+      "harvested_views": 7,
+      "dimensions": [
+        "county",
+        "raceth",
+        "region",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "LifeExpectBirth",
+      "title": "Life Expectancy from Birth",
+      "org_unit": "Community Health Assessment Program",
+      "data_sources": [
+        "Death Certificate Data",
+        "Centers for Disease Control and Prevention, National Center for Health Statistics"
+      ],
+      "published_date": "12/06/2025",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/LifeExpectBirth.html",
+      "measure_title": "years of life expectancy",
+      "unit_label": "years of life expectancy",
+      "short_unit": "yrs",
+      "rate_base": 1,
+      "higher_is_better": true,
+      "keywords": "baby infant maternal ob pregnancy prenatal teen",
+      "total_views": 7,
+      "harvested_views": 7,
+      "dimensions": [
+        "county",
+        "other",
+        "raceth",
+        "region",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "ObesityYouth",
+      "title": "Obesity - Adolescent Prevalence",
+      "org_unit": "Youth Risk and Resiliency Survey",
+      "data_sources": [
+        "Youth Risk Behavior Survey, Youth Online",
+        "New Mexico Youth Risk and Resiliency Survey"
+      ],
+      "published_date": "05/23/2021",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/ObesityYouth.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 5,
+      "harvested_views": 5,
+      "dimensions": [
+        "county",
+        "raceth",
+        "sex",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "ObesityAdult",
+      "title": "Obesity - Adult Prevalence",
+      "org_unit": "Nutrition, Obesity and Physical Activity Program",
+      "data_sources": [
+        "Behavioral Risk Factor Surveillance System Survey (BRFSS)",
+        "Behavioral Risk Factor Surveillance System (BRFSS), CDC"
+      ],
+      "published_date": "09/04/2025",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/ObesityAdult.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 9,
+      "harvested_views": 9,
+      "dimensions": [
+        "county",
+        "other",
+        "raceth",
+        "sex",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "PopDemoPov",
+      "title": "Population Demographic Characteristics - Poverty Among All Persons",
+      "org_unit": "Community Health Assessment Program",
+      "data_sources": [
+        "U.S. Census Bureau, American Community Survey 5-Year Estimates",
+        "Small Area Income and Poverty Estimates (SAIPE)"
+      ],
+      "published_date": "07/02/2025",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/PopDemoPov.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 3,
+      "harvested_views": 3,
+      "dimensions": [
+        "county",
+        "other",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "PopDemoChildPov",
+      "title": "Population Demographic Characteristics - Poverty Among Children Under Age 18",
+      "org_unit": "Community Health Assessment Program",
+      "data_sources": [
+        "U.S. Census Bureau, American Community Survey 1-Year Estimates",
+        "U.S. Census Bureau, American Community Survey 5-Year Estimates",
+        "Small Area Income and Poverty Estimates (SAIPE)"
+      ],
+      "published_date": "07/02/2025",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/PopDemoChildPov.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 3,
+      "harvested_views": 3,
+      "dimensions": [
+        "county",
+        "other",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "PopDemoChildPovUnder5",
+      "title": "Population Demographic Characteristics - Poverty Among Children Under Age 5",
+      "org_unit": "New Mexico Healthy Homes and Lead Poisoning Prevention Program",
+      "data_sources": [
+        "U.S. Census Bureau, American Community Survey 1-Year Estimates",
+        "U.S. Census Bureau, American Community Survey 5-Year Estimates",
+        "Small Area Income and Poverty Estimates (SAIPE)"
+      ],
+      "published_date": "04/18/2022",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/PopDemoChildPovUnder5.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 2,
+      "harvested_views": 2,
+      "dimensions": [
+        "county",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "PopDemoChildPov5_17",
+      "title": "Population Demographic Characteristics - Poverty Among School-aged Children (5-17)",
+      "org_unit": "Community Health Assessment Program",
+      "data_sources": [
+        "U.S. Census Bureau, American Community Survey 5-Year Estimates",
+        "Small Area Income and Poverty Estimates (SAIPE)"
+      ],
+      "published_date": "07/02/2025",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/PopDemoChildPov5_17.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 4,
+      "harvested_views": 4,
+      "dimensions": [
+        "county",
+        "other",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "Syphilis",
+      "title": "Syphilis Rates",
+      "org_unit": "Sexually-Transmitted Diseases Program",
+      "data_sources": [
+        "Division of STD Prevention, National Center for HIV/AIDS, Viral Hepatitis, STD, and TB Prevention",
+        "Patient Reporting Investigating Surveillance Manager (PRISM)"
+      ],
+      "published_date": "03/06/2026",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/Syphilis.html",
+      "measure_title": "cases per 100,000",
+      "unit_label": "cases per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "congenital infectious std sti",
+      "total_views": 4,
+      "harvested_views": 4,
+      "dimensions": [
+        "county",
+        "raceth",
+        "region",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "AlcoholBingeDrinkAdult",
+      "title": "Alcohol - Adult Binge Drinking",
+      "org_unit": "Substance Use Epidemiology",
+      "data_sources": [
+        "Behavioral Risk Factor Surveillance System Survey (BRFSS)",
+        "Behavioral Risk Factor Surveillance System (BRFSS), CDC"
+      ],
+      "published_date": "07/22/2022",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/AlcoholBingeDrinkAdult.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "binge cirrhosis drinking dwi liver substance",
+      "total_views": 4,
+      "harvested_views": 4,
+      "dimensions": [
+        "county",
+        "other",
+        "raceth",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "AlcoholChrHvyDrinkAdult",
+      "title": "Alcohol - Adult Heavy Drinking",
+      "org_unit": "Substance Use Epidemiology",
+      "data_sources": [
+        "Behavioral Risk Factor Surveillance System Survey (BRFSS)",
+        "Behavioral Risk Factor Surveillance System (BRFSS), CDC"
+      ],
+      "published_date": "03/05/2022",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/AlcoholChrHvyDrinkAdult.html",
+      "measure_title": "events per 100,000",
+      "unit_label": "events per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "binge cirrhosis drinking dwi liver substance",
+      "total_views": 6,
+      "harvested_views": 0,
+      "dimensions": [],
+      "is_ready": false
+    },
+    {
+      "name": "AlcoholRelatedHospLiver",
+      "title": "Alcohol - Alcohol-Related Chronic Liver Disease Hospital Discharges",
+      "org_unit": "Substance Use Epidemiology",
+      "data_sources": [
+        "Hospital Inpatient Discharge Data (HIDD)"
+      ],
+      "published_date": "04/08/2022",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/AlcoholRelatedHospLiver.html",
+      "measure_title": "hospitalizations per 100,000",
+      "unit_label": "hospitalizations per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "binge cirrhosis drinking dwi liver substance",
+      "total_views": 2,
+      "harvested_views": 1,
+      "dimensions": [
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "AlcoholRelatedNonfatalMVTC",
+      "title": "Alcohol - Alcohol-related Motor Vehicle Traffic Crash (MVTC) Non-fatal Injuries",
+      "org_unit": "Substance Use Epidemiology",
+      "data_sources": [
+        "New Mexico Department of Transportation, Traffic Safety Division, Statewide Traffic Records System"
+      ],
+      "published_date": "04/08/2022",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/AlcoholRelatedNonfatalMVTC.html",
+      "measure_title": "events per 100,000",
+      "unit_label": "events per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "binge cirrhosis drinking dwi liver substance",
+      "total_views": 3,
+      "harvested_views": 1,
+      "dimensions": [
+        "sex"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "AlcoholDrinkDriveAdult",
+      "title": "Alcohol - Drinking and Driving Among Adults",
+      "org_unit": "Substance Use Epidemiology",
+      "data_sources": [
+        "Behavioral Risk Factor Surveillance System Survey (BRFSS)",
+        "Behavioral Risk Factor Surveillance System (BRFSS), CDC"
+      ],
+      "published_date": "04/08/2022",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/AlcoholDrinkDriveAdult.html",
+      "measure_title": "events per 100,000",
+      "unit_label": "events per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "binge cirrhosis drinking dwi liver substance",
+      "total_views": 6,
+      "harvested_views": 0,
+      "dimensions": [],
+      "is_ready": false
+    },
+    {
+      "name": "AlcoholDrinkDriveYouth",
+      "title": "Alcohol - Drinking and Driving Among Youth",
+      "org_unit": "Substance Use Epidemiology",
+      "data_sources": [
+        "Youth Risk Behavior Survey, Youth Online",
+        "New Mexico Youth Risk and Resiliency Survey"
+      ],
+      "published_date": "06/17/2021",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/AlcoholDrinkDriveYouth.html",
+      "measure_title": "events per 100,000",
+      "unit_label": "events per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "binge cirrhosis drinking dwi liver substance",
+      "total_views": 2,
+      "harvested_views": 0,
+      "dimensions": [],
+      "is_ready": false
+    },
+    {
+      "name": "ArthPrev",
+      "title": "Arthritis Prevalence",
+      "org_unit": "Community Health Assessment Program",
+      "data_sources": [
+        "Behavioral Risk Factor Surveillance System Survey (BRFSS)",
+        "Behavioral Risk Factor Surveillance System (BRFSS), CDC"
+      ],
+      "published_date": "05/29/2026",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/ArthPrev.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 14,
+      "harvested_views": 14,
+      "dimensions": [
+        "age",
+        "county",
+        "other",
+        "raceth",
+        "region",
+        "sex",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "AsthmaHospDisChild",
+      "title": "Asthma Hospital Discharges among Children",
+      "org_unit": "Asthma Program",
+      "data_sources": [
+        "Hospital Inpatient Discharge Data (HIDD)"
+      ],
+      "published_date": "05/23/2023",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/AsthmaHospDisChild.html",
+      "measure_title": "hospitalizations per 10,000",
+      "unit_label": "hospitalizations per 10,000",
+      "short_unit": "per 10k",
+      "rate_base": 10000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 2,
+      "harvested_views": 2,
+      "dimensions": [
+        "county",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "AsthmaPrevChild",
+      "title": "Asthma Prevalence among Children",
+      "org_unit": "Asthma Program",
+      "data_sources": [
+        "Behavioral Risk Factor Surveillance System Survey (BRFSS)",
+        "Behavioral Risk Factor Surveillance System (BRFSS), CDC"
+      ],
+      "published_date": "05/23/2023",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/AsthmaPrevChild.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 2,
+      "harvested_views": 2,
+      "dimensions": [
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "BingeDrinkYouth",
+      "title": "Binge Drinking Among High School Students (Grades 9-12)",
+      "org_unit": "Youth Risk and Resiliency Survey",
+      "data_sources": [
+        "Youth Risk Behavior Survey, Youth Online",
+        "New Mexico Youth Risk and Resiliency Survey"
+      ],
+      "published_date": "04/08/2022",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/BingeDrinkYouth.html",
+      "measure_title": "events per 100,000",
+      "unit_label": "events per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": true,
+      "keywords": "",
+      "total_views": 4,
+      "harvested_views": 0,
+      "dimensions": [],
+      "is_ready": false
+    },
+    {
+      "name": "BirthMomHS",
+      "title": "Birth Mothers' Educational Attainment: High School Degree or Higher",
+      "org_unit": "Community Health Assessment Program",
+      "data_sources": [
+        "Birth Certificate Data",
+        "CDC WONDER Online"
+      ],
+      "published_date": "01/31/2019",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/BirthMomHS.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": true,
+      "keywords": "baby infant maternal ob pregnancy prenatal teen",
+      "total_views": 3,
+      "harvested_views": 3,
+      "dimensions": [
+        "county",
+        "other",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "BreastFeeding",
+      "title": "Breastfeeding in Early Postpartum Period",
+      "org_unit": "Pregnancy Risk Assessment and Monitoring System",
+      "data_sources": [
+        "U.S. Centers for Disease Control and Prevention (CDC), PRAMStat",
+        "New Mexico Pregnancy Risk Assessment Monitoring System (PRAMS)"
+      ],
+      "published_date": "02/17/2020",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/BreastFeeding.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": true,
+      "keywords": "",
+      "total_views": 3,
+      "harvested_views": 3,
+      "dimensions": [
+        "other"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "EnvHlthCOPoisHosp",
+      "title": "Carbon Monoxide Poisoning Hospitalizations",
+      "org_unit": "Environmental Public Health Tracking Program",
+      "data_sources": [
+        "Hospital Inpatient Discharge Data (HIDD)"
+      ],
+      "published_date": "07/31/2024",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/EnvHlthCOPoisHosp.html",
+      "measure_title": "hospitalizations per 100,000",
+      "unit_label": "hospitalizations per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 2,
+      "harvested_views": 2,
+      "dimensions": [
+        "county",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "CardioVasDiseaseHighBP",
+      "title": "Cardiovascular Disease - Adult Ever Told Blood Pressure Was High",
+      "org_unit": "Heart Disease & Stroke Prevention Program",
+      "data_sources": [
+        "Behavioral Risk Factor Surveillance System Survey (BRFSS)",
+        "Behavioral Risk Factor Surveillance System (BRFSS), CDC"
+      ],
+      "published_date": "03/27/2021",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/CardioVasDiseaseHighBP.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "blood pressure cardiovascular chd hypertension stroke",
+      "total_views": 7,
+      "harvested_views": 7,
+      "dimensions": [
+        "age",
+        "county",
+        "raceth",
+        "region",
+        "sex",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "CardioVasDiseaseHeartDeath",
+      "title": "Cardiovascular Disease - Heart Disease Deaths",
+      "org_unit": "Heart Disease & Stroke Prevention Program",
+      "data_sources": [
+        "Death Certificate Data",
+        "CDC WONDER Online"
+      ],
+      "published_date": "09/04/2025",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/CardioVasDiseaseHeartDeath.html",
+      "measure_title": "deaths per 100,000",
+      "unit_label": "deaths per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "blood pressure cardiovascular chd hypertension stroke",
+      "total_views": 2,
+      "harvested_views": 2,
+      "dimensions": [
+        "county",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "CardioVasDiseaseHighChol",
+      "title": "Cardiovascular Disease - High Cholesterol",
+      "org_unit": "Nutrition, Obesity and Physical Activity Program",
+      "data_sources": [
+        "Behavioral Risk Factor Surveillance System Survey (BRFSS)",
+        "Behavioral Risk Factor Surveillance System (BRFSS), CDC"
+      ],
+      "published_date": "03/27/2021",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/CardioVasDiseaseHighChol.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 7,
+      "harvested_views": 7,
+      "dimensions": [
+        "age",
+        "county",
+        "raceth",
+        "region",
+        "sex",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "CardioVasDiseasePrevl",
+      "title": "Cardiovascular Disease - Prevalence",
+      "org_unit": "Heart Disease & Stroke Prevention Program",
+      "data_sources": [
+        "Behavioral Risk Factor Surveillance System Survey (BRFSS)"
+      ],
+      "published_date": "05/06/2021",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/CardioVasDiseasePrevl.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "blood pressure cardiovascular chd hypertension stroke",
+      "total_views": 6,
+      "harvested_views": 6,
+      "dimensions": [
+        "age",
+        "county",
+        "other",
+        "raceth",
+        "sex",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "CardioVasDiseaseStrokeDeath",
+      "title": "Cardiovascular Disease - Stroke Deaths",
+      "org_unit": "Heart Disease & Stroke Prevention Program",
+      "data_sources": [
+        "Death Certificate Data",
+        "CDC WONDER Online"
+      ],
+      "published_date": "08/12/2025",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/CardioVasDiseaseStrokeDeath.html",
+      "measure_title": "deaths per 100,000",
+      "unit_label": "deaths per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "blood pressure cardiovascular chd hypertension stroke",
+      "total_views": 10,
+      "harvested_views": 10,
+      "dimensions": [
+        "county",
+        "other",
+        "raceth",
+        "region",
+        "sex",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "ChildAbuse",
+      "title": "Child Abuse and Neglect",
+      "org_unit": "Community Health Assessment Program",
+      "data_sources": [
+        "New Mexico Children, Youth and Families Department, PO Drawer 5160 Santa Fe, NM 87502-5160. Phone: ("
+      ],
+      "published_date": "09/05/2025",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/ChildAbuse.html",
+      "measure_title": "events per 1,000",
+      "unit_label": "events per 1,000",
+      "short_unit": "per 1k",
+      "rate_base": 1000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 2,
+      "harvested_views": 2,
+      "dimensions": [
+        "county",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "Chlamydia",
+      "title": "Chlamydia Rates",
+      "org_unit": "Sexually-Transmitted Diseases Program",
+      "data_sources": [
+        "Division of STD Prevention, National Center for HIV/AIDS, Viral Hepatitis, STD, and TB Prevention",
+        "New Mexico Electronic Disease Surveillance System (NM-EDSS)",
+        "Patient Reporting Investigating Surveillance Manager (PRISM)"
+      ],
+      "published_date": "01/10/2023",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/Chlamydia.html",
+      "measure_title": "cases per 100,000",
+      "unit_label": "cases per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 3,
+      "harvested_views": 3,
+      "dimensions": [
+        "county",
+        "region",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "COPDPrev",
+      "title": "Chronic Obstructive Pulmonary Disease (COPD) Prevalence",
+      "org_unit": "Population and Community Health Bureau",
+      "data_sources": [
+        "Behavioral Risk Factor Surveillance System Survey (BRFSS)",
+        "Behavioral Risk Factor Surveillance System (BRFSS), CDC"
+      ],
+      "published_date": "10/23/2018",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/COPDPrev.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 5,
+      "harvested_views": 5,
+      "dimensions": [
+        "age",
+        "county",
+        "raceth",
+        "sex",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "ContracepMeth",
+      "title": "Contraceptive Use: Use of Most-Effective and Moderately-Effective Contraceptive Methods",
+      "org_unit": "Family Planning Program",
+      "data_sources": [
+        "New Mexico Department of Health Title X Family Planning Clinics"
+      ],
+      "published_date": "04/09/2021",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/ContracepMeth.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 2,
+      "harvested_views": 2,
+      "dimensions": [
+        "age",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "Crime",
+      "title": "Crime Rate",
+      "org_unit": "Community Health Assessment Program",
+      "data_sources": [
+        "Federal Bureau of Investigation (FBI), Crime in the U.S."
+      ],
+      "published_date": "02/17/2020",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/Crime.html",
+      "measure_title": "events per 100,000",
+      "unit_label": "events per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 8,
+      "harvested_views": 8,
+      "dimensions": [
+        "other"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "DthRateAllCause",
+      "title": "Death Rate from All Causes",
+      "org_unit": "Community Health Assessment Program",
+      "data_sources": [
+        "Death Certificate Data",
+        "CDC WONDER Online"
+      ],
+      "published_date": "03/15/2021",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/DthRateAllCause.html",
+      "measure_title": "deaths per 100,000",
+      "unit_label": "deaths per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 12,
+      "harvested_views": 12,
+      "dimensions": [
+        "county",
+        "other",
+        "raceth",
+        "region",
+        "sex",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "DthRateLdgCause",
+      "title": "Death Rates from Leading Causes of Death",
+      "org_unit": "Community Health Assessment Program",
+      "data_sources": [
+        "Death Certificate Data",
+        "CDC WONDER Online"
+      ],
+      "published_date": "03/05/2025",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/DthRateLdgCause.html",
+      "measure_title": "deaths per 100,000",
+      "unit_label": "deaths per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 5,
+      "harvested_views": 5,
+      "dimensions": [
+        "age",
+        "other",
+        "raceth",
+        "sex",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "FoodInsec",
+      "title": "Food Insecurity",
+      "org_unit": "Community Health Assessment Program",
+      "data_sources": [
+        "U.S. Department of Agriculture Economic Research Service",
+        "Feeding America, Map the Meal Gap Report"
+      ],
+      "published_date": "07/10/2025",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/FoodInsec.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 3,
+      "harvested_views": 3,
+      "dimensions": [
+        "county",
+        "other",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "FoodInsecChild",
+      "title": "Food Insecurity among Children",
+      "org_unit": "Community Health Assessment Program",
+      "data_sources": [],
+      "published_date": "07/10/2025",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/FoodInsecChild.html",
+      "measure_title": "events per 1,000",
+      "unit_label": "events per 1,000",
+      "short_unit": "per 1k",
+      "rate_base": 1000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 3,
+      "harvested_views": 3,
+      "dimensions": [
+        "county",
+        "other",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "GenHlth",
+      "title": "General Health Status",
+      "org_unit": "Behavioral Risk Factor Surveillance System",
+      "data_sources": [
+        "Behavioral Risk Factor Surveillance System Survey (BRFSS)",
+        "Behavioral Risk Factor Surveillance System (BRFSS), CDC"
+      ],
+      "published_date": "04/08/2022",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/GenHlth.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 12,
+      "harvested_views": 11,
+      "dimensions": [
+        "county",
+        "other",
+        "raceth",
+        "region",
+        "sex",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "Gonorrhea",
+      "title": "Gonorrhea Rates",
+      "org_unit": "Sexually-Transmitted Diseases Program",
+      "data_sources": [
+        "Division of STD Prevention, National Center for HIV/AIDS, Viral Hepatitis, STD, and TB Prevention",
+        "Patient Reporting Investigating Surveillance Manager (PRISM)"
+      ],
+      "published_date": "01/11/2023",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/Gonorrhea.html",
+      "measure_title": "cases per 100,000",
+      "unit_label": "cases per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 2,
+      "harvested_views": 2,
+      "dimensions": [
+        "county",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "HIVAIDSNewStage3",
+      "title": "HIV-1 Infection - New Stage 3 Infections (i.e., AIDS) in Individuals age 13 and above, New Mexico",
+      "org_unit": "HIV Surveillance & Epidemiology Program",
+      "data_sources": [
+        "Electronic HIV & AIDS Reporting System (eHARS) database"
+      ],
+      "published_date": "06/27/2023",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/HIVAIDSNewStage3.html",
+      "measure_title": "cases per 100,000",
+      "unit_label": "cases per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 2,
+      "harvested_views": 1,
+      "dimensions": [
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "HIVAIDSPersLiving",
+      "title": "HIV-1 Infection - Persons Living with HIV-1 Infection (All Stages), \u2265 13 years of age.",
+      "org_unit": "HIV Surveillance & Epidemiology Program",
+      "data_sources": [
+        "HIV Surveillance Report, CDC (Multiple years)",
+        "Electronic HIV & AIDS Reporting System (eHARS) database"
+      ],
+      "published_date": "05/02/2023",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/HIVAIDSPersLiving.html",
+      "measure_title": "cases per 100,000",
+      "unit_label": "cases per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 8,
+      "harvested_views": 0,
+      "dimensions": [],
+      "is_ready": false
+    },
+    {
+      "name": "HIVAIDSNewDx",
+      "title": "HIV-1 Infections (Newly Diagnosed, All Stages) in Individuals aged 13 and above, New Mexico",
+      "org_unit": "HIV Surveillance & Epidemiology Program",
+      "data_sources": [
+        "HIV Surveillance Report, CDC (Multiple years)",
+        "Electronic HIV & AIDS Reporting System (eHARS) database"
+      ],
+      "published_date": "06/27/2023",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/HIVAIDSNewDx.html",
+      "measure_title": "cases per 100,000",
+      "unit_label": "cases per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 6,
+      "harvested_views": 0,
+      "dimensions": [],
+      "is_ready": false
+    },
+    {
+      "name": "HlthCarePriCareProviders",
+      "title": "Health Care Access - Primary Care Physicians Compared to Population Size",
+      "org_unit": "Community Health Assessment Program",
+      "data_sources": [
+        "New Mexico Health Care Workforce Committee, University of New Mexico Health Sciences Center"
+      ],
+      "published_date": "11/19/2020",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/HlthCarePriCareProviders.html",
+      "measure_title": "events per 1,000",
+      "unit_label": "events per 1,000",
+      "short_unit": "per 1k",
+      "rate_base": 1000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 2,
+      "harvested_views": 2,
+      "dimensions": [
+        "county",
+        "urban_rural"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "HlthCarePriProv",
+      "title": "Health Care Access - Primary Medical Provider",
+      "org_unit": "Community Health Assessment Program",
+      "data_sources": [
+        "Behavioral Risk Factor Surveillance System Survey (BRFSS)",
+        "Behavioral Risk Factor Surveillance System (BRFSS), CDC"
+      ],
+      "published_date": "11/02/2023",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/HlthCarePriProv.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 6,
+      "harvested_views": 6,
+      "dimensions": [
+        "county",
+        "other",
+        "raceth",
+        "sex",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "HlthCareAccessMedCost",
+      "title": "Health Care Access - Unable to Get Care Because of Cost",
+      "org_unit": "Community Health Assessment Program",
+      "data_sources": [
+        "Behavioral Risk Factor Surveillance System Survey (BRFSS)",
+        "Behavioral Risk Factor Surveillance System (BRFSS), CDC"
+      ],
+      "published_date": "09/03/2025",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/HlthCareAccessMedCost.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 9,
+      "harvested_views": 9,
+      "dimensions": [
+        "age",
+        "county",
+        "other",
+        "raceth",
+        "sex",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "HlthInsurBRFSS",
+      "title": "Health Insurance Coverage - BRFSS Survey Estimates",
+      "org_unit": "Community Health Assessment Program",
+      "data_sources": [
+        "Behavioral Risk Factor Surveillance System Survey (BRFSS)",
+        "Behavioral Risk Factor Surveillance System (BRFSS), CDC"
+      ],
+      "published_date": "10/15/2023",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/HlthInsurBRFSS.html",
+      "measure_title": "events per 100,000",
+      "unit_label": "events per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 7,
+      "harvested_views": 0,
+      "dimensions": [],
+      "is_ready": false
+    },
+    {
+      "name": "HlthInsurCensus",
+      "title": "Health Insurance Coverage - Estimates from U.S. Census Bureau",
+      "org_unit": "Community Health Assessment Program",
+      "data_sources": [
+        "U.S. Census Bureau, American Community Survey 5-Year Estimates",
+        "U.S. Census Bureau, Small Area Health Insurance Estimates (SAHIE)"
+      ],
+      "published_date": "08/01/2025",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/HlthInsurCensus.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 3,
+      "harvested_views": 3,
+      "dimensions": [
+        "age",
+        "county",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "HlthInsurCensusChild",
+      "title": "Health Insurance Coverage - Estimates from U.S. Census Bureau",
+      "org_unit": "Community Health Assessment Program",
+      "data_sources": [
+        "U.S. Census Bureau, Small Area Health Insurance Estimates (SAHIE)"
+      ],
+      "published_date": "08/01/2025",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/HlthInsurCensusChild.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 3,
+      "harvested_views": 3,
+      "dimensions": [
+        "county",
+        "other",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "Homicide",
+      "title": "Homicide",
+      "org_unit": "Injury Epidemiology",
+      "data_sources": [
+        "Death Certificate Data",
+        "CDC WONDER Online"
+      ],
+      "published_date": "02/06/2019",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/Homicide.html",
+      "measure_title": "deaths per 100,000",
+      "unit_label": "deaths per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 15,
+      "harvested_views": 6,
+      "dimensions": [
+        "other",
+        "raceth",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "Immun431331",
+      "title": "Immunization - Childhood Coverage with 4:3:1:3:3:1:4, National Immunization Survey",
+      "org_unit": "New Mexico Immunization Program",
+      "data_sources": [
+        "ChildVaxView Interactive"
+      ],
+      "published_date": "02/17/2020",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/Immun431331.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": true,
+      "keywords": "",
+      "total_views": 1,
+      "harvested_views": 1,
+      "dimensions": [
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "ImmunInfluenzaAdult",
+      "title": "Immunization - Influenza Vaccination, Adults Age 65+",
+      "org_unit": "New Mexico Immunization Program",
+      "data_sources": [
+        "FluVaxView Interactive"
+      ],
+      "published_date": "02/17/2020",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/ImmunInfluenzaAdult.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": true,
+      "keywords": "",
+      "total_views": 4,
+      "harvested_views": 4,
+      "dimensions": [
+        "county",
+        "other",
+        "raceth",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "ImmunPneumoAdult",
+      "title": "Immunization - Pneumonia Vaccination, Adults Age 65+",
+      "org_unit": "New Mexico Immunization Program",
+      "data_sources": [
+        "Behavioral Risk Factor Surveillance System Survey (BRFSS)",
+        "AdultVaxView Interactive"
+      ],
+      "published_date": "02/17/2020",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/ImmunPneumoAdult.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": true,
+      "keywords": "",
+      "total_views": 4,
+      "harvested_views": 4,
+      "dimensions": [
+        "county",
+        "other",
+        "raceth",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "InfluenzaPneumoDeath",
+      "title": "Influenza and Pneumonia Deaths",
+      "org_unit": "Influenza Surveillance Program",
+      "data_sources": [
+        "Death Certificate Data",
+        "CDC WONDER Online"
+      ],
+      "published_date": "04/21/2022",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/InfluenzaPneumoDeath.html",
+      "measure_title": "deaths per 100,000",
+      "unit_label": "deaths per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 9,
+      "harvested_views": 9,
+      "dimensions": [
+        "county",
+        "other",
+        "raceth",
+        "region",
+        "sex",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "InjuryChildDeath",
+      "title": "Injury - Child Injury Deaths",
+      "org_unit": "Injury Epidemiology Unit",
+      "data_sources": [
+        "Death Certificate Data",
+        "CDC WONDER Online"
+      ],
+      "published_date": "08/23/2020",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/InjuryChildDeath.html",
+      "measure_title": "deaths per 100,000",
+      "unit_label": "deaths per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 11,
+      "harvested_views": 5,
+      "dimensions": [
+        "other",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "InjuryDomViol",
+      "title": "Injury - Domestic Violence",
+      "org_unit": "Sexual Violence Epidemiology",
+      "data_sources": [
+        "The New Mexico Interpersonal Violence Data Central Repository"
+      ],
+      "published_date": "02/17/2020",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/InjuryDomViol.html",
+      "measure_title": "events per 100,000",
+      "unit_label": "events per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 1,
+      "harvested_views": 0,
+      "dimensions": [],
+      "is_ready": false
+    },
+    {
+      "name": "InjuryMVCDeath",
+      "title": "Injury - Motor Vehicle Traffic Crash Deaths",
+      "org_unit": "Injury Epidemiology Unit",
+      "data_sources": [
+        "Death Certificate Data",
+        "CDC WONDER Online"
+      ],
+      "published_date": "05/16/2022",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/InjuryMVCDeath.html",
+      "measure_title": "deaths per 100,000",
+      "unit_label": "deaths per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 8,
+      "harvested_views": 8,
+      "dimensions": [
+        "county",
+        "other",
+        "raceth",
+        "region",
+        "sex",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "InjuryMVTCNonfatal",
+      "title": "Injury - Motor Vehicle Traffic Crash Non-fatal Injuries",
+      "org_unit": "Injury Epidemiology Unit",
+      "data_sources": [
+        "New Mexico Department of Transportation, Traffic Safety Division, Statewide Traffic Records System"
+      ],
+      "published_date": "06/26/2018",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/InjuryMVTCNonfatal.html",
+      "measure_title": "events per 100,000",
+      "unit_label": "events per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 3,
+      "harvested_views": 1,
+      "dimensions": [
+        "sex"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "InjuryFallsDeath",
+      "title": "Injury - Older Adult Falls Deaths",
+      "org_unit": "Injury Epidemiology Unit",
+      "data_sources": [
+        "Death Certificate Data",
+        "WISQARS and WONDER (1999 and later)",
+        "CDC WONDER Online"
+      ],
+      "published_date": "09/04/2025",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/InjuryFallsDeath.html",
+      "measure_title": "deaths per 100,000",
+      "unit_label": "deaths per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 3,
+      "harvested_views": 3,
+      "dimensions": [
+        "county",
+        "other",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "InjuryFallsHosp",
+      "title": "Injury - Older Adult Falls Hospitalization",
+      "org_unit": "Injury Epidemiology Unit",
+      "data_sources": [
+        "Hospital Inpatient Discharge Data (HIDD)"
+      ],
+      "published_date": "02/17/2020",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/InjuryFallsHosp.html",
+      "measure_title": "hospitalizations per 10,000",
+      "unit_label": "hospitalizations per 10,000",
+      "short_unit": "per 10k",
+      "rate_base": 10000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 4,
+      "harvested_views": 4,
+      "dimensions": [
+        "county",
+        "raceth",
+        "sex",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "InjurySexViol",
+      "title": "Injury - Sexual Violence",
+      "org_unit": "Sexual Violence Epidemiology",
+      "data_sources": [
+        "The New Mexico Interpersonal Violence Data Central Repository"
+      ],
+      "published_date": "11/02/2015",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/InjurySexViol.html",
+      "measure_title": "cases per 100,000",
+      "unit_label": "cases per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 1,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "InjuryTBIDeath",
+      "title": "Injury - Traumatic Brain Injury Deaths",
+      "org_unit": "Injury Epidemiology Unit",
+      "data_sources": [
+        "Death Certificate Data",
+        "CDC WONDER Online"
+      ],
+      "published_date": "11/27/2020",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/InjuryTBIDeath.html",
+      "measure_title": "deaths per 100,000",
+      "unit_label": "deaths per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 5,
+      "harvested_views": 1,
+      "dimensions": [
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "InjuryTBIED",
+      "title": "Injury - Traumatic Brain Injury Emergency Department Visits",
+      "org_unit": "Injury Epidemiology Unit",
+      "data_sources": [
+        "Emergency Department (ED) dataset"
+      ],
+      "published_date": "11/27/2020",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/InjuryTBIED.html",
+      "measure_title": "ED visits per 10,000",
+      "unit_label": "ED visits per 10,000",
+      "short_unit": "per 10k",
+      "rate_base": 10000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 2,
+      "harvested_views": 2,
+      "dimensions": [
+        "county",
+        "sex"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "InjuryTBIHosp",
+      "title": "Injury - Traumatic Brain Injury Hospitalization",
+      "org_unit": "Injury Epidemiology Unit",
+      "data_sources": [
+        "Hospital Inpatient Discharge Data (HIDD)"
+      ],
+      "published_date": "11/27/2020",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/InjuryTBIHosp.html",
+      "measure_title": "hospitalizations per 10,000",
+      "unit_label": "hospitalizations per 10,000",
+      "short_unit": "per 10k",
+      "rate_base": 10000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 2,
+      "harvested_views": 2,
+      "dimensions": [
+        "county",
+        "sex"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "InjuryUnintenDeath",
+      "title": "Injury - Unintentional Injury Deaths",
+      "org_unit": "Injury Epidemiology Unit",
+      "data_sources": [
+        "Death Certificate Data",
+        "CDC WONDER Online"
+      ],
+      "published_date": "06/18/2025",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/InjuryUnintenDeath.html",
+      "measure_title": "deaths per 100,000",
+      "unit_label": "deaths per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 12,
+      "harvested_views": 12,
+      "dimensions": [
+        "county",
+        "other",
+        "raceth",
+        "region",
+        "sex",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "InjuryUnintenHosp",
+      "title": "Injury - Unintentional Injury Hospitalization",
+      "org_unit": "Injury Epidemiology Unit",
+      "data_sources": [
+        "Hospital Inpatient Discharge Data (HIDD)"
+      ],
+      "published_date": "11/27/2020",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/InjuryUnintenHosp.html",
+      "measure_title": "hospitalizations per 10,000",
+      "unit_label": "hospitalizations per 10,000",
+      "short_unit": "per 10k",
+      "rate_base": 10000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 5,
+      "harvested_views": 4,
+      "dimensions": [
+        "county",
+        "region",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "InjuryYouthHxForceSex",
+      "title": "Injury - Youth History of Forced Sex",
+      "org_unit": "Sexual Violence Epidemiology",
+      "data_sources": [
+        "Youth Risk Behavior Survey, Youth Online",
+        "New Mexico Youth Risk and Resiliency Survey"
+      ],
+      "published_date": "03/02/2017",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/InjuryYouthHxForceSex.html",
+      "measure_title": "events per 100,000",
+      "unit_label": "events per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 5,
+      "harvested_views": 0,
+      "dimensions": [],
+      "is_ready": false
+    },
+    {
+      "name": "InjuryYouthPhysDatingViol",
+      "title": "Injury - Youth Physical Dating Violence",
+      "org_unit": "Sexual Violence Epidemiology",
+      "data_sources": [
+        "Youth Risk Behavior Survey, Youth Online",
+        "New Mexico Youth Risk and Resiliency Survey"
+      ],
+      "published_date": "02/17/2020",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/InjuryYouthPhysDatingViol.html",
+      "measure_title": "events per 100,000",
+      "unit_label": "events per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 6,
+      "harvested_views": 0,
+      "dimensions": [],
+      "is_ready": false
+    },
+    {
+      "name": "InvasivePneumo",
+      "title": "Invasive Pneumococcal Disease - Persons Aged 65 Years and Older",
+      "org_unit": "Active Bacterial Core (ABCs) Surveillance Program",
+      "data_sources": [
+        "National Notifiable Diseases Surveillance System (NNDSS)",
+        "New Mexico Electronic Disease Surveillance System (NM-EDSS)",
+        "NMEDSS and NETSS (2005 and earlier)"
+      ],
+      "published_date": "02/17/2020",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/InvasivePneumo.html",
+      "measure_title": "events per 100,000",
+      "unit_label": "events per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 4,
+      "harvested_views": 4,
+      "dimensions": [
+        "county",
+        "raceth",
+        "region",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "LiteracyAdult",
+      "title": "Literacy - Adults Lacking Basic Prose Literacy Skills",
+      "org_unit": "Community Health Assessment Program",
+      "data_sources": [
+        "National Adult Literacy Survey"
+      ],
+      "published_date": "09/09/2015",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/LiteracyAdult.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 1,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "MedicaidEnroll",
+      "title": "Medicaid Enrollment",
+      "org_unit": "Community Health Assessment Program",
+      "data_sources": [
+        "Kaiser Family Foundation CMS data",
+        "New Mexico Human Services Department, Income Support Division, Benefit Delivery and Data Reporting B"
+      ],
+      "published_date": "01/31/2019",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/MedicaidEnroll.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 3,
+      "harvested_views": 3,
+      "dimensions": [
+        "county",
+        "other",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "MentHlthAdultDepression",
+      "title": "Mental Health - Adult Depression",
+      "org_unit": "Mental Health Epidemiology",
+      "data_sources": [
+        "Behavioral Risk Factor Surveillance System Survey (BRFSS)"
+      ],
+      "published_date": "05/09/2022",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/MentHlthAdultDepression.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 8,
+      "harvested_views": 8,
+      "dimensions": [
+        "county",
+        "raceth",
+        "region",
+        "sex",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "MentHlthAdult",
+      "title": "Mental Health - Adult Self-reported Mental Distress",
+      "org_unit": "Mental Health Epidemiology",
+      "data_sources": [
+        "Behavioral Risk Factor Surveillance System Survey (BRFSS)",
+        "Behavioral Risk Factor Surveillance System (BRFSS), CDC"
+      ],
+      "published_date": "04/07/2023",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/MentHlthAdult.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 10,
+      "harvested_views": 10,
+      "dimensions": [
+        "county",
+        "other",
+        "raceth",
+        "region",
+        "sex",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "MentHlthAdultSuicConsider",
+      "title": "Mental Health - Adult Suicidal Ideation",
+      "org_unit": "Mental Health Epidemiology",
+      "data_sources": [
+        "Behavioral Risk Factor Surveillance System Survey (BRFSS)"
+      ],
+      "published_date": "05/09/2022",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/MentHlthAdultSuicConsider.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 8,
+      "harvested_views": 8,
+      "dimensions": [
+        "county",
+        "raceth",
+        "region",
+        "sex",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "MentHlthAdultSuicAtt",
+      "title": "Mental Health - Adult Suicide Attempts",
+      "org_unit": "Mental Health Epidemiology",
+      "data_sources": [
+        "Behavioral Risk Factor Surveillance System Survey (BRFSS)"
+      ],
+      "published_date": "04/09/2018",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/MentHlthAdultSuicAtt.html",
+      "measure_title": "deaths per 100,000",
+      "unit_label": "deaths per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "behavioral depression mental health self-harm",
+      "total_views": 8,
+      "harvested_views": 0,
+      "dimensions": [],
+      "is_ready": false
+    },
+    {
+      "name": "MentHlthEDSelfInjury",
+      "title": "Mental Health - Emergency Department Admissions for Self Injury",
+      "org_unit": "Mental Health Epidemiology",
+      "data_sources": [
+        "Emergency Department (ED) dataset"
+      ],
+      "published_date": "02/03/2017",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/MentHlthEDSelfInjury.html",
+      "measure_title": "ED visits per 100,000",
+      "unit_label": "ED visits per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 5,
+      "harvested_views": 5,
+      "dimensions": [
+        "county",
+        "region",
+        "sex",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "MentHlthYouthSuicAtt",
+      "title": "Mental Health - Youth Attempted Suicide",
+      "org_unit": "Youth Risk and Resiliency Survey",
+      "data_sources": [
+        "Youth Risk Behavior Survey, Youth Online",
+        "New Mexico Youth Risk and Resiliency Survey"
+      ],
+      "published_date": "03/28/2022",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/MentHlthYouthSuicAtt.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "behavioral depression mental health self-harm",
+      "total_views": 8,
+      "harvested_views": 7,
+      "dimensions": [
+        "county",
+        "raceth",
+        "region",
+        "sex",
+        "urban_rural"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "MentHlthYouth",
+      "title": "Mental Health - Youth Feeling Sad/Hopeless",
+      "org_unit": "Youth Risk and Resiliency Survey",
+      "data_sources": [
+        "Youth Risk Behavior Survey, Youth Online",
+        "New Mexico Youth Risk and Resiliency Survey"
+      ],
+      "published_date": "09/05/2025",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/MentHlthYouth.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 9,
+      "harvested_views": 9,
+      "dimensions": [
+        "county",
+        "raceth",
+        "region",
+        "sex",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "MentHlthYouthInjuredSuicAtt",
+      "title": "Mental Health - Youth Injured in a Suicide Attempt",
+      "org_unit": "Youth Risk and Resiliency Survey",
+      "data_sources": [
+        "Youth Risk Behavior Survey, Youth Online",
+        "New Mexico Youth Risk and Resiliency Survey"
+      ],
+      "published_date": "05/09/2022",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/MentHlthYouthInjuredSuicAtt.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "behavioral depression mental health self-harm",
+      "total_views": 8,
+      "harvested_views": 8,
+      "dimensions": [
+        "county",
+        "raceth",
+        "region",
+        "sex",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "MentHlthYouthSelfHarm",
+      "title": "Mental Health - Youth Non-Suicidal Self Injury",
+      "org_unit": "Youth Risk and Resiliency Survey",
+      "data_sources": [
+        "New Mexico Youth Risk and Resiliency Survey"
+      ],
+      "published_date": "05/09/2022",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/MentHlthYouthSelfHarm.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 8,
+      "harvested_views": 7,
+      "dimensions": [
+        "county",
+        "raceth",
+        "region",
+        "sex",
+        "urban_rural"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "MentHlthYouthSuicConsider",
+      "title": "Mental Health - Youth Seriously Considered Suicide",
+      "org_unit": "Youth Risk and Resiliency Survey",
+      "data_sources": [
+        "Youth Risk Behavior Survey, Youth Online",
+        "New Mexico Youth Risk and Resiliency Survey"
+      ],
+      "published_date": "05/09/2022",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/MentHlthYouthSuicConsider.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "behavioral depression mental health self-harm",
+      "total_views": 7,
+      "harvested_views": 7,
+      "dimensions": [
+        "county",
+        "raceth",
+        "sex",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "MentHlthYouthSuicPlan",
+      "title": "Mental Health - Youth Who Made a Suicide Plan",
+      "org_unit": "Youth Risk and Resiliency Survey",
+      "data_sources": [
+        "Youth Risk Behavior Survey, Youth Online",
+        "New Mexico Youth Risk and Resiliency Survey"
+      ],
+      "published_date": "05/09/2022",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/MentHlthYouthSuicPlan.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "behavioral depression mental health self-harm",
+      "total_views": 8,
+      "harvested_views": 8,
+      "dimensions": [
+        "county",
+        "raceth",
+        "region",
+        "sex",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "MultChronCond",
+      "title": "Multiple Chronic Conditions",
+      "org_unit": "Population and Community Health Bureau",
+      "data_sources": [
+        "Behavioral Risk Factor Surveillance System Survey (BRFSS)"
+      ],
+      "published_date": "02/17/2020",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/MultChronCond.html",
+      "measure_title": "events per 100,000",
+      "unit_label": "events per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 19,
+      "harvested_views": 19,
+      "dimensions": [
+        "age",
+        "county",
+        "other",
+        "raceth",
+        "region",
+        "sex",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "PopDemoEngNoWell",
+      "title": "New Mexico Population - Language, Speak English Less than 'Very Well'",
+      "org_unit": "Community Health Assessment Program",
+      "data_sources": [
+        "U.S. Census Bureau, American Community Survey 5-Year Estimates"
+      ],
+      "published_date": "05/03/2019",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/PopDemoEngNoWell.html",
+      "measure_title": "events per 100,000",
+      "unit_label": "events per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 3,
+      "harvested_views": 0,
+      "dimensions": [],
+      "is_ready": false
+    },
+    {
+      "name": "PopDemoMedianInc",
+      "title": "New Mexico Population - Median Household Income",
+      "org_unit": "Community Health Assessment Program",
+      "data_sources": [
+        "U.S. Census Bureau, American Community Survey 1-Year Estimates",
+        "U.S. Census Bureau, American Community Survey 5-Year Estimates",
+        "Small Area Income and Poverty Estimates (SAIPE)"
+      ],
+      "published_date": "02/17/2020",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/PopDemoMedianInc.html",
+      "measure_title": "USD (median)",
+      "unit_label": "USD (median)",
+      "short_unit": "USD",
+      "rate_base": 1,
+      "higher_is_better": true,
+      "keywords": "",
+      "total_views": 4,
+      "harvested_views": 4,
+      "dimensions": [
+        "county",
+        "other",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "PopDemoWrkngParent",
+      "title": "New Mexico Population - Young Children With Parents in the Workforce",
+      "org_unit": "Community Health Assessment Program",
+      "data_sources": [
+        "U.S. Census Bureau, American Community Survey 5-Year Estimates"
+      ],
+      "published_date": "12/21/2018",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/PopDemoWrkngParent.html",
+      "measure_title": "events per 100,000",
+      "unit_label": "events per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 3,
+      "harvested_views": 0,
+      "dimensions": [],
+      "is_ready": false
+    },
+    {
+      "name": "NutriYouthFruitVeg",
+      "title": "Nutrition - Adolescent Fruit and Vegetable Consumption",
+      "org_unit": "Youth Risk and Resiliency Survey",
+      "data_sources": [
+        "Youth Risk Behavior Survey, Youth Online",
+        "New Mexico Youth Risk and Resiliency Survey"
+      ],
+      "published_date": "01/08/2019",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/NutriYouthFruitVeg.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 4,
+      "harvested_views": 4,
+      "dimensions": [
+        "county",
+        "raceth",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "NutriAdultFruitVeg",
+      "title": "Nutrition - Adult Fruit and Vegetable Consumption",
+      "org_unit": "Nutrition, Obesity and Physical Activity Program",
+      "data_sources": [
+        "Behavioral Risk Factor Surveillance System Survey (BRFSS)",
+        "Behavioral Risk Factor Surveillance System (BRFSS), CDC"
+      ],
+      "published_date": "11/02/2023",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/NutriAdultFruitVeg.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": true,
+      "keywords": "",
+      "total_views": 4,
+      "harvested_views": 4,
+      "dimensions": [
+        "county",
+        "raceth",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "DrugOverdoseED",
+      "title": "Opioid Overdose Related Emergency Department Visits",
+      "org_unit": "Substance Use Epidemiology",
+      "data_sources": [
+        "Emergency Department (ED) dataset"
+      ],
+      "published_date": "05/28/2021",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/DrugOverdoseED.html",
+      "measure_title": "ED visits per 100,000",
+      "unit_label": "ED visits per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "fentanyl heroin meth opioid overdose poisoning substance",
+      "total_views": 2,
+      "harvested_views": 2,
+      "dimensions": [
+        "county",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "OralHlthDentVisit",
+      "title": "Oral Health - Annual Dental Visits Among Adults",
+      "org_unit": "Office of Oral Health",
+      "data_sources": [
+        "Behavioral Risk Factor Surveillance System Survey (BRFSS)",
+        "Behavioral Risk Factor Surveillance System (BRFSS), CDC"
+      ],
+      "published_date": "09/04/2025",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/OralHlthDentVisit.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": true,
+      "keywords": "",
+      "total_views": 10,
+      "harvested_views": 10,
+      "dimensions": [
+        "age",
+        "county",
+        "other",
+        "raceth",
+        "region",
+        "sex",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "OralHlthToothRetention",
+      "title": "Oral Health - Tooth Retention",
+      "org_unit": "Office of Oral Health",
+      "data_sources": [
+        "Behavioral Risk Factor Surveillance System Survey (BRFSS)",
+        "Behavioral Risk Factor Surveillance System (BRFSS), CDC"
+      ],
+      "published_date": "02/17/2020",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/OralHlthToothRetention.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 10,
+      "harvested_views": 10,
+      "dimensions": [
+        "age",
+        "county",
+        "other",
+        "raceth",
+        "region",
+        "sex",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "Pertussis",
+      "title": "Pertussis",
+      "org_unit": "Infectious Disease Epidemiology Bureau",
+      "data_sources": [
+        "National Notifiable Diseases Surveillance System (NNDSS)",
+        "New Mexico Electronic Disease Surveillance System (NM-EDSS)",
+        "NMEDSS and NETSS (2005 and earlier)"
+      ],
+      "published_date": "09/12/2022",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/Pertussis.html",
+      "measure_title": "cases per 100,000",
+      "unit_label": "cases per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 4,
+      "harvested_views": 4,
+      "dimensions": [
+        "county",
+        "region",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "PhysicalActYouth",
+      "title": "Physical Activity - Adolescent Prevalence",
+      "org_unit": "Youth Risk and Resiliency Survey",
+      "data_sources": [
+        "Youth Risk Behavior Survey, Youth Online",
+        "New Mexico Youth Risk and Resiliency Survey"
+      ],
+      "published_date": "05/23/2021",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/PhysicalActYouth.html",
+      "measure_title": "events per 100,000",
+      "unit_label": "events per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 4,
+      "harvested_views": 0,
+      "dimensions": [],
+      "is_ready": false
+    },
+    {
+      "name": "PhysicalActAdult",
+      "title": "Physical Activity - Adult Prevalence",
+      "org_unit": "Nutrition, Obesity and Physical Activity Program",
+      "data_sources": [
+        "Behavioral Risk Factor Surveillance System Survey (BRFSS)",
+        "Behavioral Risk Factor Surveillance System (BRFSS), CDC"
+      ],
+      "published_date": "04/29/2021",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/PhysicalActAdult.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 7,
+      "harvested_views": 7,
+      "dimensions": [
+        "county",
+        "other",
+        "raceth",
+        "sex",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "PhysicalActYouthPEDaily",
+      "title": "Physical Activity, Adolescent - Attends Physical Education Class Daily",
+      "org_unit": "Youth Risk and Resiliency Survey",
+      "data_sources": [
+        "Youth Risk Behavior Survey, Youth Online",
+        "New Mexico Youth Risk and Resiliency Survey"
+      ],
+      "published_date": "01/07/2019",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/PhysicalActYouthPEDaily.html",
+      "measure_title": "events per 100,000",
+      "unit_label": "events per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 4,
+      "harvested_views": 0,
+      "dimensions": [],
+      "is_ready": false
+    },
+    {
+      "name": "PhysicalActYouthTV",
+      "title": "Physical Activity, Adolescent - Watching 3+ Hours of TV Daily",
+      "org_unit": "Youth Risk and Resiliency Survey",
+      "data_sources": [
+        "Youth Risk Behavior Survey, Youth Online",
+        "New Mexico Youth Risk and Resiliency Survey"
+      ],
+      "published_date": "02/17/2020",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/PhysicalActYouthTV.html",
+      "measure_title": "events per 100,000",
+      "unit_label": "events per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 4,
+      "harvested_views": 0,
+      "dimensions": [],
+      "is_ready": false
+    },
+    {
+      "name": "PopDemoAge0_17",
+      "title": "Population Demographic Characteristics - Age 0-17",
+      "org_unit": "Community Health Assessment Program",
+      "data_sources": [
+        "CDC WONDER Online",
+        "New Mexico Population Estimates",
+        "U.S. Census Bureau, American Community Survey 1-Year Estimates",
+        "U.S. Census Bureau, 2010 Census"
+      ],
+      "published_date": "03/04/2022",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/PopDemoAge0_17.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 5,
+      "harvested_views": 5,
+      "dimensions": [
+        "county",
+        "other",
+        "raceth",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "PopDemoAge5",
+      "title": "Population Demographic Characteristics - Age 0-5",
+      "org_unit": "Community Health Assessment Program",
+      "data_sources": [
+        "New Mexico Population Estimates"
+      ],
+      "published_date": "11/27/2020",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/PopDemoAge5.html",
+      "measure_title": "events per 100,000",
+      "unit_label": "events per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 6,
+      "harvested_views": 0,
+      "dimensions": [],
+      "is_ready": false
+    },
+    {
+      "name": "PopDemoAge65",
+      "title": "Population Demographic Characteristics - Age 65+",
+      "org_unit": "Community Health Assessment Program",
+      "data_sources": [
+        "CDC WONDER Online",
+        "New Mexico Population Estimates",
+        "U.S. Census Bureau, 2010 Census"
+      ],
+      "published_date": "03/16/2021",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/PopDemoAge65.html",
+      "measure_title": "events per 100,000",
+      "unit_label": "events per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 6,
+      "harvested_views": 0,
+      "dimensions": [],
+      "is_ready": false
+    },
+    {
+      "name": "PopDemoDependRatio",
+      "title": "Population Demographic Characteristics - Age Dependency Ratio",
+      "org_unit": "Community Health Assessment Program",
+      "data_sources": [
+        "National Bridged Race Population Estimates",
+        "New Mexico Population Estimates"
+      ],
+      "published_date": "04/29/2021",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/PopDemoDependRatio.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 5,
+      "harvested_views": 5,
+      "dimensions": [
+        "county",
+        "other",
+        "region",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "PopDemoAgeDist",
+      "title": "Population Demographic Characteristics - Age Distribution",
+      "org_unit": "Community Health Assessment Program",
+      "data_sources": [
+        "New Mexico Population Estimates"
+      ],
+      "published_date": "02/15/2022",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/PopDemoAgeDist.html",
+      "measure_title": "events per 100,000",
+      "unit_label": "events per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 1,
+      "harvested_views": 1,
+      "dimensions": [
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "PopDemoEducBach",
+      "title": "Population Demographic Characteristics - Education, Bachelor's Degree or Higher",
+      "org_unit": "Community Health Assessment Program",
+      "data_sources": [
+        "U.S. Census Bureau, American Community Survey 1-Year Estimates",
+        "U.S. Census Bureau, American Community Survey 5-Year Estimates"
+      ],
+      "published_date": "11/27/2020",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/PopDemoEducBach.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": true,
+      "keywords": "",
+      "total_views": 6,
+      "harvested_views": 6,
+      "dimensions": [
+        "county",
+        "other",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "PopDemoEduc",
+      "title": "Population Demographic Characteristics - Education, No High School Diploma",
+      "org_unit": "Community Health Assessment Program",
+      "data_sources": [
+        "U.S. Census Bureau, American Community Survey 1-Year Estimates",
+        "U.S. Census Bureau, American Community Survey 5-Year Estimates"
+      ],
+      "published_date": "11/27/2020",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/PopDemoEduc.html",
+      "measure_title": "events per 100,000",
+      "unit_label": "events per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": true,
+      "keywords": "",
+      "total_views": 8,
+      "harvested_views": 0,
+      "dimensions": [],
+      "is_ready": false
+    },
+    {
+      "name": "PopDemoNoEnglish",
+      "title": "Population Demographic Characteristics - Language Other Than English Spoken at Home",
+      "org_unit": "Community Health Assessment Program",
+      "data_sources": [
+        "U.S. Census Bureau, American Community Survey 1-Year Estimates",
+        "U.S. Census Bureau, American Community Survey 5-Year Estimates"
+      ],
+      "published_date": "04/08/2022",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/PopDemoNoEnglish.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 5,
+      "harvested_views": 5,
+      "dimensions": [
+        "county",
+        "other",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "PopDemoSnglParent",
+      "title": "Population Demographic Characteristics - Single Female Head of Household",
+      "org_unit": "Community Health Assessment Program",
+      "data_sources": [
+        "U.S. Census Bureau, American Community Survey 1-Year Estimates",
+        "U.S. Census Bureau, American Community Survey 5-Year Estimates"
+      ],
+      "published_date": "04/08/2022",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/PopDemoSnglParent.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 6,
+      "harvested_views": 6,
+      "dimensions": [
+        "county",
+        "other",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "PregIntent",
+      "title": "Pregnancy Intention - Title X/NM Family Planning Program",
+      "org_unit": "Family Planning Program",
+      "data_sources": [
+        "New Mexico Department of Health Title X Family Planning Clinics"
+      ],
+      "published_date": "02/17/2020",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/PregIntent.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 2,
+      "harvested_views": 2,
+      "dimensions": [
+        "age",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "PrenCare",
+      "title": "Prenatal Care in the First Trimester",
+      "org_unit": "Maternal/Child Health Epidemiology Program",
+      "data_sources": [
+        "Birth Certificate Data",
+        "CDC WONDER Online"
+      ],
+      "published_date": "09/04/2025",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/PrenCare.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": true,
+      "keywords": "",
+      "total_views": 7,
+      "harvested_views": 7,
+      "dimensions": [
+        "county",
+        "raceth",
+        "region",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "HSGraduation",
+      "title": "Public Education - High School Graduation Rate",
+      "org_unit": "Community Health Assessment Program",
+      "data_sources": [
+        "National Center for Education Statistics"
+      ],
+      "published_date": "04/29/2021",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/HSGraduation.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": true,
+      "keywords": "",
+      "total_views": 5,
+      "harvested_views": 5,
+      "dimensions": [
+        "county",
+        "other",
+        "raceth",
+        "sex",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "SeatBeltYouth",
+      "title": "Seat Belt Use Among Adolescents",
+      "org_unit": "Youth Risk and Resiliency Survey",
+      "data_sources": [
+        "Youth Risk Behavior Survey, Youth Online",
+        "New Mexico Youth Risk and Resiliency Survey"
+      ],
+      "published_date": "12/01/2014",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/SeatBeltYouth.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 4,
+      "harvested_views": 4,
+      "dimensions": [
+        "county",
+        "raceth",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "SuicDeath",
+      "title": "Suicide Death",
+      "org_unit": "Injury Epidemiology",
+      "data_sources": [
+        "Death Certificate Data",
+        "CDC WONDER Online"
+      ],
+      "published_date": "09/05/2025",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/SuicDeath.html",
+      "measure_title": "deaths per 100,000",
+      "unit_label": "deaths per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "behavioral depression mental health self-harm",
+      "total_views": 15,
+      "harvested_views": 13,
+      "dimensions": [
+        "age",
+        "county",
+        "other",
+        "raceth",
+        "region",
+        "sex",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "BirthTeen",
+      "title": "Teen Birth Rate",
+      "org_unit": "Family Planning Program",
+      "data_sources": [
+        "Birth Certificate Data",
+        "CDC WONDER Online"
+      ],
+      "published_date": "07/21/2022",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/BirthTeen.html",
+      "measure_title": "births per 1,000",
+      "unit_label": "births per 1,000",
+      "short_unit": "per 1k",
+      "rate_base": 1000,
+      "higher_is_better": false,
+      "keywords": "baby infant maternal ob pregnancy prenatal teen",
+      "total_views": 10,
+      "harvested_views": 10,
+      "dimensions": [
+        "county",
+        "other",
+        "raceth",
+        "region",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "TobaccoSmokelessAdult",
+      "title": "Tobacco Use - Adult Smokeless Tobacco Prevalence",
+      "org_unit": "Tobacco Use Prevention and Control Program",
+      "data_sources": [
+        "Behavioral Risk Factor Surveillance System Survey (BRFSS)",
+        "Behavioral Risk Factor Surveillance System (BRFSS), CDC"
+      ],
+      "published_date": "04/13/2021",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/TobaccoSmokelessAdult.html",
+      "measure_title": "events per 100,000",
+      "unit_label": "events per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 9,
+      "harvested_views": 0,
+      "dimensions": [],
+      "is_ready": false
+    },
+    {
+      "name": "TobaccoSmokeAdult",
+      "title": "Tobacco Use - Adult Smoking Prevalence",
+      "org_unit": "Tobacco Use Prevention and Control Program",
+      "data_sources": [
+        "Behavioral Risk Factor Surveillance System Survey (BRFSS)",
+        "Behavioral Risk Factor Surveillance System (BRFSS), CDC"
+      ],
+      "published_date": "11/02/2023",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/TobaccoSmokeAdult.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 10,
+      "harvested_views": 10,
+      "dimensions": [
+        "age",
+        "county",
+        "other",
+        "raceth",
+        "sex",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "TobaccoSmokeECigYouth",
+      "title": "Tobacco Use - Youth E-Cigarette Prevalence",
+      "org_unit": "Tobacco Use Prevention and Control Program",
+      "data_sources": [],
+      "published_date": "05/04/2021",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/TobaccoSmokeECigYouth.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 8,
+      "harvested_views": 8,
+      "dimensions": [
+        "county",
+        "other",
+        "raceth",
+        "sex",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "TobaccoSmokeYouthFreq",
+      "title": "Tobacco Use - Youth Frequent Smoking",
+      "org_unit": "Substance Use Epidemiology",
+      "data_sources": [
+        "Youth Risk Behavior Survey, Youth Online",
+        "New Mexico Youth Risk and Resiliency Survey"
+      ],
+      "published_date": "05/28/2021",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/TobaccoSmokeYouthFreq.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 1,
+      "harvested_views": 1,
+      "dimensions": [
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "TobaccoOverallPrevYouth",
+      "title": "Tobacco Use - Youth Overall Tobacco Prevalence",
+      "org_unit": "Tobacco Use Prevention and Control Program",
+      "data_sources": [],
+      "published_date": "05/05/2021",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/TobaccoOverallPrevYouth.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 8,
+      "harvested_views": 8,
+      "dimensions": [
+        "county",
+        "other",
+        "raceth",
+        "sex",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "TobaccoSmokelessYouth",
+      "title": "Tobacco Use - Youth Smokeless Tobacco Prevalence",
+      "org_unit": "Tobacco Use Prevention and Control Program",
+      "data_sources": [
+        "Youth Risk Behavior Survey, Youth Online",
+        "New Mexico Youth Risk and Resiliency Survey"
+      ],
+      "published_date": "05/05/2021",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/TobaccoSmokelessYouth.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 8,
+      "harvested_views": 8,
+      "dimensions": [
+        "county",
+        "other",
+        "raceth",
+        "sex",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "TobaccoSmokeYouth",
+      "title": "Tobacco Use - Youth Smoking Prevalence",
+      "org_unit": "Tobacco Use Prevention and Control Program",
+      "data_sources": [
+        "Youth Risk Behavior Survey, Youth Online",
+        "New Mexico Youth Risk and Resiliency Survey"
+      ],
+      "published_date": "04/09/2021",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/TobaccoSmokeYouth.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 9,
+      "harvested_views": 9,
+      "dimensions": [
+        "county",
+        "other",
+        "raceth",
+        "sex",
+        "urban_rural",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "Unemploy",
+      "title": "Unemployment Rate",
+      "org_unit": "Community Health Assessment Program",
+      "data_sources": [
+        "New Mexico Department of Workforce Solutions",
+        "U.S. Census Bureau, American Community Survey 5-Year Estimates"
+      ],
+      "published_date": "04/29/2021",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/Unemploy.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 2,
+      "harvested_views": 2,
+      "dimensions": [
+        "county",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "YPLL",
+      "title": "Years of Potential Life Lost (YPLL - Premature Mortality) Before Age 75",
+      "org_unit": "Community Health Assessment Program",
+      "data_sources": [
+        "Death Certificate Data"
+      ],
+      "published_date": "09/30/2025",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/YPLL.html",
+      "measure_title": "deaths per 100,000",
+      "unit_label": "deaths per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 4,
+      "harvested_views": 4,
+      "dimensions": [
+        "county",
+        "other",
+        "raceth",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "DrugUseYouthCocaine",
+      "title": "Youth Current Cocaine Use",
+      "org_unit": "Substance Use Epidemiology",
+      "data_sources": [
+        "Youth Risk Behavior Survey, Youth Online",
+        "New Mexico Youth Risk and Resiliency Survey"
+      ],
+      "published_date": "05/28/2021",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/DrugUseYouthCocaine.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "fentanyl heroin meth opioid overdose poisoning substance",
+      "total_views": 3,
+      "harvested_views": 3,
+      "dimensions": [
+        "county",
+        "raceth",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "DrugUseYouthHeroin",
+      "title": "Youth Current Heroin Use",
+      "org_unit": "Substance Use Epidemiology",
+      "data_sources": [
+        "New Mexico Youth Risk and Resiliency Survey"
+      ],
+      "published_date": "05/28/2021",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/DrugUseYouthHeroin.html",
+      "measure_title": "events per 100,000",
+      "unit_label": "events per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "fentanyl heroin meth opioid overdose poisoning substance",
+      "total_views": 1,
+      "harvested_views": 1,
+      "dimensions": [
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "DrugUseYouthInhalant",
+      "title": "Youth Current Inhalant Use",
+      "org_unit": "Substance Use Epidemiology",
+      "data_sources": [
+        "Youth Risk Behavior Survey, Youth Online",
+        "New Mexico Youth Risk and Resiliency Survey"
+      ],
+      "published_date": "05/28/2021",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/DrugUseYouthInhalant.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "fentanyl heroin meth opioid overdose poisoning substance",
+      "total_views": 2,
+      "harvested_views": 2,
+      "dimensions": [
+        "county",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "DrugUseYouthMarij",
+      "title": "Youth Current Marijuana Use",
+      "org_unit": "Substance Use Epidemiology",
+      "data_sources": [
+        "Youth Risk Behavior Survey, Youth Online",
+        "New Mexico Youth Risk and Resiliency Survey"
+      ],
+      "published_date": "05/28/2021",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/DrugUseYouthMarij.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "fentanyl heroin meth opioid overdose poisoning substance",
+      "total_views": 1,
+      "harvested_views": 1,
+      "dimensions": [
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "DrugUseYouthMeth",
+      "title": "Youth Current Methamphetamine Use",
+      "org_unit": "Substance Use Epidemiology",
+      "data_sources": [
+        "Youth Risk Behavior Survey, Youth Online",
+        "New Mexico Youth Risk and Resiliency Survey"
+      ],
+      "published_date": "12/19/2018",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/DrugUseYouthMeth.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "fentanyl heroin meth opioid overdose poisoning substance",
+      "total_views": 1,
+      "harvested_views": 1,
+      "dimensions": [
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "YouthRiskHomeless",
+      "title": "Youth Experiencing Housing Instability",
+      "org_unit": "Youth Risk and Resiliency Survey",
+      "data_sources": [
+        "New Mexico Youth Risk and Resiliency Survey"
+      ],
+      "published_date": "05/20/2022",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/YouthRiskHomeless.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 7,
+      "harvested_views": 7,
+      "dimensions": [
+        "county",
+        "other",
+        "raceth",
+        "sex",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "DrugUseYouthPain",
+      "title": "Youth Use of Pain Killers to Get High",
+      "org_unit": "Substance Use Epidemiology",
+      "data_sources": [
+        "New Mexico Youth Risk and Resiliency Survey"
+      ],
+      "published_date": "05/28/2021",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/DrugUseYouthPain.html",
+      "measure_title": "events per 100,000",
+      "unit_label": "events per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
+      "higher_is_better": false,
+      "keywords": "fentanyl heroin meth opioid overdose poisoning substance",
+      "total_views": 2,
+      "harvested_views": 2,
+      "dimensions": [
+        "county",
+        "year"
+      ],
+      "is_ready": true
+    },
+    {
+      "name": "CareSuppRelatFamily",
+      "title": "Youth with a Caring and Supportive Relationship in the Family",
+      "org_unit": "Youth Risk and Resiliency Survey",
+      "data_sources": [
+        "New Mexico Youth Risk and Resiliency Survey"
+      ],
+      "published_date": "06/04/2019",
+      "summary_url": "https://ibis.doh.nm.gov/indicator/summary/CareSuppRelatFamily.html",
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
+      "higher_is_better": false,
+      "keywords": "",
+      "total_views": 3,
+      "harvested_views": 3,
+      "dimensions": [
+        "county",
+        "region",
+        "urban_rural"
+      ],
+      "is_ready": true
+    }
+  ]
+}

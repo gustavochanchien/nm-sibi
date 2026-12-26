@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="NM-SIBI logo">
+  <defs>
+    <linearGradient id="nmsibi-blue" x1="10" y1="6" x2="54" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#2563EB" />
+    </linearGradient>
+    <linearGradient id="nmsibi-purple" x1="10" y1="22" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#6D28D9" />
+    </linearGradient>
+    <clipPath id="nmsibi-state">
+      <path d="M 11 6 L 53 6 L 53 52 L 26 52 L 24.5 54 L 19 54 L 19 58 L 11 58 Z" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#nmsibi-state)">
+    <!-- Top half: Blue -->
+    <path d="M 6 2 L 58 2 L 58 17 L 43 24 L 32 37 L 23 32 L 6 43 Z" fill="url(#nmsibi-blue)" />
+    <!-- Bottom half: Purple -->
+    <path d="M 6 43 L 23 32 L 32 37 L 43 24 L 58 17 L 58 62 L 6 62 Z" fill="url(#nmsibi-purple)" />
+    <!-- Rising chart line cutting through the state -->
+    <path
+      d="M 8 42 L 23 32 L 32 37 L 43 24 L 56 17.5"
+      stroke="#F8FAFC"
+      stroke-width="2.8"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    <circle cx="23" cy="32" r="2.2" fill="#F8FAFC" />
+    <circle cx="32" cy="37" r="2.2" fill="#F8FAFC" />
+    <circle cx="43" cy="24" r="2.2" fill="#F8FAFC" />
+  </g>
+
+  <!-- Crisp NM state silhouette border -->
+  <path
+    d="M 11 6 L 53 6 L 53 52 L 26 52 L 24.5 54 L 19 54 L 19 58 L 11 58 Z"
+    stroke="#E2E8F0"
+    stroke-opacity="0.72"
+    stroke-width="1.6"
+    stroke-linejoin="round"
+  />
+</svg>

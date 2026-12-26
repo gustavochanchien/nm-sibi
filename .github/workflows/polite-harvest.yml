@@ -1,0 +1,57 @@
+name: Polite Nightly NM-IBIS Harvest
+
+on:
+  schedule:
+    # Runs once nightly at 08:15 UTC (2:15 AM Mountain Time — off-peak for NMDOH)
+    - cron: '15 8 * * *'
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: 'Max views to harvest in this run'
+        default: '45'
+      delay:
+        description: 'Base delay in seconds between requests'
+        default: '4.0'
+
+permissions:
+  contents: write
+
+jobs:
+  harvest:
+    # Prevent forks from unintentionally scheduling automated crawls against ibis.doh.nm.gov
+    if: github.repository == 'gustavochanchien/nm-sibi'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Restore harvester SQLite cache
+        uses: actions/cache@v4
+        with:
+          path: data/nm_sibi.sqlite3
+          key: nm-sibi-sqlite-${{ github.run_id }}
+          restore-keys: |
+            nm-sibi-sqlite-
+
+      - name: Sync master NM-IBIS indicator catalog (1 request)
+        run: python3 harvester/sync_catalog.py
+
+      - name: Polite rate-limited view harvest (respects Apache mod_qos)
+        run: |
+          LIMIT="${{ github.event.inputs.limit || '45' }}"
+          DELAY="${{ github.event.inputs.delay || '4.0' }}"
+          python3 harvester/crawl_polite.py --limit "$LIMIT" --delay "$DELAY"
+
+      - name: Compile zero-backend static web JSON shards
+        run: python3 harvester/build_web_shards.py
+
+      - name: Commit updated static shards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/
+          git diff --cached --quiet || git commit -m "chore(harvest): polite nightly NM-IBIS sync"
+          git push

@@ -1,0 +1,51 @@
+{
+  "name": "nm-sibi",
+  "version": "0.1.0",
+  "license": "MIT",
+  "type": "module",
+  "description": "NM-SIBI: Open-source modern interface and in-browser light biostatistics workbench for New Mexico IBIS (ibis.doh.nm.gov)",
+  "homepage": "https://nm-sibi.web.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gustavochanchien/nm-sibi.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gustavochanchien/nm-sibi/issues"
+  },
+  "keywords": [
+    "new-mexico",
+    "public-health",
+    "epidemiology",
+    "biostatistics",
+    "nm-ibis",
+    "open-data",
+    "civic-tech",
+    "vue"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest",
+    "test:e2e": "playwright test",
+    "harvest:catalog": "python3 harvester/sync_catalog.py",
+    "harvest:polite": "python3 harvester/crawl_polite.py --limit 50 --delay 4.0",
+    "harvest:ibisq": "python3 harvester/ibisq_harvester.py --limit 15 --delay 4.5",
+    "harvest:check-updates": "python3 harvester/check_updates.py",
+    "harvest:shards": "python3 harvester/build_web_shards.py && python3 harvester/build_parquet.py"
+  },
+  "dependencies": {
+    "chart.js": "^4.4.8",
+    "lucide-vue-next": "^0.475.0",
+    "vue": "^3.5.13",
+    "vue-chartjs": "^5.3.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "@vue/test-utils": "^2.4.6",
+    "jsdom": "^26.0.0",
+    "vite": "^6.4.1",
+    "vitest": "^3.0.7"
+  }
+}

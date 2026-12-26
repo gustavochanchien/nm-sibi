@@ -1,0 +1,10 @@
+# Full development, test, and relay dependencies for NM-SIBI.
+# Note: core harvester scripts (sync_catalog, crawl_polite, build_web_shards)
+# run on Python 3.11+ standard library alone.
+-r relay/requirements.txt
+
+# Optional Parquet export (harvester/build_parquet.py)
+pyarrow>=18.0
+
+# Test suite
+pytest>=8.0
