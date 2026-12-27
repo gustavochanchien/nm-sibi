@@ -81,3 +81,43 @@ def test_parse_view_html_extracts_records_measure_and_notes():
     assert r["measure_value"] == 100.1
     assert r["value_attr"] == "Unstable"
     assert r["numerator"] == 9.0
+
+
+def test_inspect_builder_form_handles_checkbox_and_select_years():
+    from backfill_broken_l1 import FALLBACK_BUILDERS, inspect_builder_form
+
+    assert len(FALLBACK_BUILDERS) == 17
+    acs_html = '''
+    <form>
+      <input name="Year" type="checkbox" value="2019" checked>
+      <input name="Year" type="checkbox" value="2018">
+      <select name="GeoCnty"><option value="1">Bernalillo</option></select>
+      <select name="_CategoryGroupByDimensionName">
+        <option value="GeoProxy">Geo</option>
+        <option value="Year">Year</option>
+      </select>
+    </form>
+    '''
+    meta = inspect_builder_form(acs_html)
+    assert meta["year_dim"] == "Year"
+    assert meta["years"] == ["2019", "2018"]
+    assert "GeoCnty" in meta["geo_proxies"]
+    assert not meta["has_year_proxy"]
+
+    brfss_html = '''
+    <form id="form">
+      <input id="selection.1.1" name="AlcoholChrnHvy" type="radio" value="1" checked>
+      <input name="YearProxy" type="radio" value="Year11_All" checked>
+      <select name="Year11_All">
+        <option value="2023">2023</option>
+        <option value="2022">(no 2022 data)</option>
+        <option value="2021">2021</option>
+      </select>
+    </form>
+    '''
+    bmeta = inspect_builder_form(brfss_html)
+    assert bmeta["year_dim"] == "Year11_All"
+    assert bmeta["years"] == ["2023", "2021"]
+    assert bmeta["has_year_proxy"]
+    assert ("AlcoholChrnHvy", "1") in bmeta["default_checked"]
+

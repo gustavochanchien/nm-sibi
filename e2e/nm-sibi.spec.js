@@ -285,12 +285,15 @@ test.describe('NM-SIBI End-to-End Browser Verification (Desktop + Mobile + Data 
     await page.locator('[data-testid="theme-toggle"]').click();
     await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
     await expect(page.locator('body')).toHaveCSS('background-color', 'rgb(15, 23, 42)'); // #0f172a Slate-900
+    await expect(page.locator('[data-testid="generated-query-code"]')).toHaveCSS('background-color', 'rgb(11, 17, 32)');
 
     await page.reload();
     await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
 
     await page.locator('[data-testid="theme-toggle"]').click();
     await expect(page.locator('html')).toHaveAttribute('data-theme', 'light');
+    await expect(page.locator('[data-testid="generated-query-code"]')).toHaveCSS('background-color', 'rgb(248, 250, 252)');
+    await expect(page.locator('[data-testid="github-repo-link"]')).toHaveAttribute('href', 'https://github.com/gustavochanchien/nm-sibi');
   });
 
   test('Query Studio multi-database BYOK (Census signup guide + codegen) and CDC PLACES live relay', async ({ page }) => {

@@ -369,6 +369,7 @@ def main():
             "harvested_views": len(harvested_views),
             "dimensions": sorted({v["dimension_type"] for v in harvested_views}),
             "is_ready": len(harvested_views) > 0,
+            "upstream_unavailable": (not harvested_views and len(vrows) > 0 and all(v["status"] == "done" for v in vrows)),
         }
         catalog_items.append(cat_entry)
 

@@ -42,6 +42,7 @@ It has three decoupled subsystems:
   - `sync_catalog.py` — Fetches master indicator catalog (1 request) and populates SQLite queue.
   - `crawl_polite.py` / `daemon.py` — Polite rate-limited crawlers with jitter, daily caps, auto-backoff, and `ETag`/`Last-Modified`.
   - `ibisq_catalog.py`, `ibisq_schema.py`, `ibisq_harvester.py`, `check_updates.py` — Layer-2 IBIS-Q schema indexer and weekly freshness sentinel.
+  - `backfill_broken_l1.py` — Polite IBIS-Q fallback backfill for Layer-1 indicators whose upstream `/indicator/view/*.html` pages truncate at 24 KB.
   - `build_web_shards.py`, `build_parquet.py`, `build_external_matrix.py` — Compilers that produce `public/data/*.json` and optional `data/parquet/*.parquet`.
 - `relay/`
   - `app.py` — FastAPI live relay (`GET /api/health`, `GET /api/query`, `GET /api/external`, freshness cron).
