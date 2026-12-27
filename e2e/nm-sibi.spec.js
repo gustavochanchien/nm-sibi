@@ -342,4 +342,62 @@ test.describe('NM-SIBI End-to-End Browser Verification (Desktop + Mobile + Data 
     await expect(page.locator('[data-testid="live-result-map"]')).toBeVisible();
     await expect(page.locator('.main-pane')).toContainText('McKinley');
   });
+
+  test('Multi-measure Query Studio scale preset, live composite scale recalculation, and Indicator sub-measure tabs', async ({ page }) => {
+    await page.route(/^https:\/\/fonts\.(googleapis|gstatic)\.com\//, (route) =>
+      route.fulfill({ status: 200, contentType: 'text/css', body: '' }),
+    );
+    await page.route('**/api/query*', async (route) => {
+      const url = new URL(route.request().url());
+      const path = url.searchParams.get('path') || '';
+      const valByPath = {
+        'acs/ACSSocial/SpanNoEn.html': { '35001': 5.2, '35013': 13.8, '35031': 2.1 },
+        'acs/ACSSocial/OthrNoEn.html': { '35001': 1.1, '35013': 0.2, '35031': 15.4 },
+        'acs/ACSSocial/AsiaNoEn.html': { '35001': 0.9, '35013': 0.4, '35031': 0.3 },
+        'acs/ACSSocial/EuroNoEn.html': { '35001': 0.3, '35013': 0.1, '35031': 0.1 },
+      };
+      const vals = valByPath[path] || { '35001': 1.0, '35013': 1.0, '35031': 1.0 };
+      await route.fulfill({
+        status: 200,
+        contentType: 'application/json',
+        body: JSON.stringify({
+          builder_path: path,
+          title: path,
+          measure_type: 'acs',
+          record_count: 3,
+          cache_status: 'HIT',
+          fetched_at: '2026-12-26T22:00:00+00:00',
+          records: [
+            { fips: '35001', category_code: 'GeoCnty.1', category_title: 'Bernalillo', value: vals['35001'], suppression_state: 'ok' },
+            { fips: '35013', category_code: 'GeoCnty.13', category_title: 'Doña Ana', value: vals['35013'], suppression_state: 'ok' },
+            { fips: '35031', category_code: 'GeoCnty.31', category_title: 'McKinley', value: vals['35031'], suppression_state: 'ok' },
+          ],
+        }),
+      });
+    });
+
+    await page.goto('/');
+    // Load the 4-language English < Very Well scale preset
+    await page.locator('[data-testid="preset-english-scale"]').click();
+    await expect(page.locator('[data-testid="scale-measure-row"]')).toHaveCount(4);
+    await expect(page.locator('[data-testid="generated-query-code"]')).toContainText('SpanNoEn.html');
+    await expect(page.locator('[data-testid="generated-query-code"]')).toContainText('OthrNoEn.html');
+
+    // Run live multi-measure scale query -> renders composite choropleth + side-by-side table
+    await page.locator('[data-testid="run-live-query-btn"]').click();
+    await expect(page.locator('[data-testid="multi-measure-results"]')).toBeVisible();
+    await expect(page.locator('[data-testid="multi-result-map"]')).toBeVisible();
+    await expect(page.locator('[data-testid="multi-measure-table"]')).toContainText('McKinley');
+    // McKinley sum: 2.1 + 15.4 + 0.3 + 0.1 = 17.9
+    await expect(page.locator('[data-testid="multi-measure-table"]')).toContainText('17.9');
+
+    // Switch scale method to 0-100 live in-browser -> updates badge immediately
+    await page.locator('[data-testid="scale-method-minmax"]').click();
+    await expect(page.locator('[data-testid="multi-measure-results"]')).toContainText('0–100 Weighted Scale');
+
+    // Verify PopDemoEngNoWell indicator shows sibling sub-measure tabs on Indicators -> Map
+    await page.goto('/?tab=map&ind=PopDemoEngNoWell');
+    await expect(page.locator('[data-testid="indicator-submeasure-tabs"]')).toBeVisible();
+    await expect(page.locator('[data-testid="indicator-submeasure-tabs"] [role="tab"]')).toHaveCount(5);
+  });
 });

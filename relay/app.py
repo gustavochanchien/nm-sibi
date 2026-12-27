@@ -345,8 +345,32 @@ async def execute_upstream_ibisq(builder: dict, params: list[tuple[str, str]]) -
         if r1.status_code >= 400:
             return {"upstream_status": r1.status_code, "parse_status": "UPSTREAM_ERROR"}
 
+        # Auto-include required default checked measure radio/checkbox inputs (e.g. BRFSS/YRRS)
+        submit_params = list(params)
+        existing_keys = {k for k, _ in submit_params}
+        b_html = decode_ibis_html(r1.content, r1.headers.get("content-type", ""))
+        form_m = re.search(r'<form\b[^>]*id=["\']form["\'][^>]*>(.*?)</form>', b_html, re.S | re.I)
+        form_html = form_m.group(1) if form_m else ""
+        default_extras: list[tuple[str, str]] = []
+        for tag in re.findall(r"<input\b[^>]*>", form_html, re.I):
+            if not re.search(r"\bchecked\b", tag, re.I):
+                continue
+            nm = re.search(r'name=["\']([^"\']+)["\']', tag, re.I)
+            vm = re.search(r'value=["\']([^"\']+)["\']', tag, re.I)
+            if not (nm and vm):
+                continue
+            k, v = nm.group(1).strip(), vm.group(1).strip()
+            if not k or not v or k in existing_keys:
+                continue
+            if k in ("GeoProxy", "YearProxy") or k.startswith(("Geo", "Year", "siteMenu", "expandable")):
+                continue
+            if (k, v) not in default_extras:
+                default_extras.append((k, v))
+        if default_extras:
+            submit_params = default_extras + submit_params
+
         # Step 2: Submit form params (do NOT auto-follow redirects to prevent double-fetch!)
-        encoded_body = urlencode(params).encode("utf-8")
+        encoded_body = urlencode(submit_params).encode("utf-8")
         r2 = await client.post(
             builder["submit_url"],
             content=encoded_body,

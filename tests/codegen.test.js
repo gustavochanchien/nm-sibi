@@ -3,6 +3,7 @@ import {
   buildIbisParams,
   buildRelayQueryUrl,
   generateCurlCode,
+  generateMultiMeasureCode,
   generatePythonCode,
   generateRCode,
   generateSasCode,
@@ -105,5 +106,51 @@ describe('queryCodegen.js — Python, R, SAS, and cURL NM-IBIS generators', () =
     const rCode = generateExternalCode('r', epa, pm25, { years: ['2024'] }, { includeKey: true, apiKey: 'mykey', apiEmail: 'test@nm.gov' });
     expect(rCode).toContain('test@nm.gov');
     expect(rCode).toContain('mykey');
+  });
+
+  it('generates combined multi-measure & composite scale scripts in Python, R, SAS, and cURL', () => {
+    const entries = [
+      {
+        label: 'Spanish (< Very Well)',
+        weight: 1,
+        reverse: false,
+        builder: {
+          path: 'acs/ACSSocial/SpanNoEn.html',
+          title: 'Spanish',
+          builder_url: 'https://ibis.doh.nm.gov/query/builder/acs/ACSSocial/SpanNoEn.html',
+          submit_url: 'https://ibis.doh.nm.gov/query/submit/acs/ACSSocial/SpanNoEn.html',
+          result_url: 'https://ibis.doh.nm.gov/query/result/acs/ACSSocial/SpanNoEn.html',
+        },
+      },
+      {
+        label: 'Other / Indigenous (< Very Well)',
+        weight: 2,
+        reverse: false,
+        builder: {
+          path: 'acs/ACSSocial/OthrNoEn.html',
+          title: 'Other Language',
+          builder_url: 'https://ibis.doh.nm.gov/query/builder/acs/ACSSocial/OthrNoEn.html',
+          submit_url: 'https://ibis.doh.nm.gov/query/submit/acs/ACSSocial/OthrNoEn.html',
+          result_url: 'https://ibis.doh.nm.gov/query/result/acs/ACSSocial/OthrNoEn.html',
+        },
+      },
+    ];
+    const py = generateMultiMeasureCode('python', entries, sampleConfig, { method: 'sum', label: 'English < Very Well' });
+    expect(py).toContain('SpanNoEn.html');
+    expect(py).toContain('OthrNoEn.html');
+    expect(py).toContain('composite_scale');
+    expect(py).toContain('SCALE_METHOD = "sum"');
+
+    const r = generateMultiMeasureCode('r', entries, sampleConfig, { method: 'minmax', label: 'English Scale' });
+    expect(r).toContain('SpanNoEn.html');
+    expect(r).toContain('scale_method <- "minmax"');
+
+    const sas = generateMultiMeasureCode('sas', entries, sampleConfig, { method: 'sum' });
+    expect(sas).toContain('%macro fetch_ibis');
+    expect(sas).toContain('composite_sum');
+
+    const sh = generateMultiMeasureCode('curl', entries, sampleConfig, { method: 'sum' });
+    expect(sh).toContain('SpanNoEn.html');
+    expect(sh).toContain('OthrNoEn.html');
   });
 });

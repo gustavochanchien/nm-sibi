@@ -332,6 +332,126 @@
                 </option>
               </select>
             </div>
+
+            <!-- Multi-Measure & Composite Scale Builder -->
+            <div
+              data-testid="multi-measure-panel"
+              style="margin-top:10px;border:1px solid var(--border-subtle);border-radius:8px;padding:9px 10px;background:var(--bg-page);"
+            >
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;margin-bottom:6px;">
+                <span style="display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:700;color:var(--ink-secondary);">
+                  <Layers :size="13" style="color:var(--accent);" />
+                  Multi-Measure / Scale
+                  <span v-if="isMultiMeasureMode" class="badge badge-accent">{{ scaleMeasures.length }} active</span>
+                </span>
+                <div style="display:flex;gap:5px;flex-wrap:wrap;">
+                  <button
+                    type="button"
+                    class="btn btn-sm"
+                    data-testid="add-scale-measure-btn"
+                    style="padding:3px 8px;font-size:11px;"
+                    :disabled="!selectedBuilder || scaleMeasures.length >= 6 || scaleMeasures.some((m) => m.path === selectedPath)"
+                    @click="addCurrentMeasureToScale"
+                  >
+                    <Plus :size="12" />
+                    <span>Add to Scale</span>
+                  </button>
+                  <button
+                    v-if="scaleMeasures.length"
+                    type="button"
+                    class="btn btn-ghost btn-sm"
+                    data-testid="clear-scale-btn"
+                    style="padding:3px 7px;font-size:11px;"
+                    @click="clearScaleMeasures"
+                  >
+                    Single Mode
+                  </button>
+                </div>
+              </div>
+
+              <div style="display:flex;gap:4px;flex-wrap:wrap;align-items:center;">
+                <span style="font-size:10.5px;color:var(--ink-muted);font-weight:600;">Scale Presets:</span>
+                <button
+                  v-for="preset in SCALE_PRESETS"
+                  :key="preset.id"
+                  type="button"
+                  class="pill"
+                  :data-testid="`preset-${preset.id}`"
+                  :class="activePresetId === preset.id ? 'active' : ''"
+                  style="font-size:10.5px;padding:2px 7px;"
+                  @click="applyScalePreset(preset)"
+                >
+                  {{ preset.label }}
+                </button>
+              </div>
+
+              <div v-if="scaleMeasures.length" style="margin-top:8px;display:flex;flex-direction:column;gap:5px;">
+                <div
+                  v-for="(m, idx) in scaleMeasures"
+                  :key="m.path"
+                  data-testid="scale-measure-row"
+                  style="display:flex;align-items:center;gap:6px;padding:5px 7px;border-radius:6px;background:var(--bg-surface);border:1px solid var(--border-subtle);font-size:11.5px;"
+                >
+                  <span style="flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;" :title="m.title">
+                    <strong>{{ idx + 1 }}.</strong> {{ m.shortLabel }}
+                  </span>
+                  <label
+                    style="display:inline-flex;align-items:center;gap:3px;font-size:10.5px;color:var(--ink-muted);white-space:nowrap;"
+                    title="Relative weight in composite scale"
+                  >
+                    w
+                    <input
+                      v-model.number="m.weight"
+                      type="number"
+                      min="0.1"
+                      max="10"
+                      step="0.5"
+                      style="width:44px;padding:2px 4px;font-size:11px;font-family:var(--font-mono);border:1px solid var(--border-strong);border-radius:4px;background:var(--bg-page);color:var(--ink-primary);"
+                    />
+                  </label>
+                  <button
+                    v-if="scaleMethod === 'minmax' || scaleMethod === 'zscore'"
+                    type="button"
+                    class="pill"
+                    :class="m.reverse ? 'active' : ''"
+                    style="font-size:10px;padding:2px 6px;"
+                    :title="m.reverse ? 'Reversed: lower raw values increase the composite scale' : 'Normal: higher raw values increase the composite scale'"
+                    @click="m.reverse = !m.reverse"
+                  >
+                    {{ m.reverse ? 'Rev ↓' : 'Dir ↑' }}
+                  </button>
+                  <button
+                    type="button"
+                    class="btn btn-ghost btn-sm"
+                    style="padding:2px 4px;"
+                    :aria-label="`Remove ${m.shortLabel}`"
+                    @click="removeScaleMeasure(m.path)"
+                  >
+                    <X :size="12" />
+                  </button>
+                </div>
+
+                <div style="display:flex;align-items:center;gap:5px;flex-wrap:wrap;margin-top:3px;">
+                  <span style="font-size:10.5px;font-weight:600;color:var(--ink-muted);">SCALE METHOD:</span>
+                  <button
+                    v-for="sm in SCALE_METHODS"
+                    :key="sm.id"
+                    type="button"
+                    class="pill"
+                    :data-testid="`scale-method-${sm.id}`"
+                    :class="scaleMethod === sm.id ? 'active' : ''"
+                    style="font-size:10.5px;padding:2px 7px;"
+                    :title="sm.tip"
+                    @click="scaleMethod = sm.id"
+                  >
+                    {{ sm.label }}
+                  </button>
+                </div>
+                <div v-if="scaleMeasures.length === 1" style="font-size:11px;color:var(--ink-muted);">
+                  Select another measure above and click <strong>Add to Scale</strong> to query them side-by-side.
+                </div>
+              </div>
+            </div>
           </template>
 
           <!-- External Database Measure Picker -->
@@ -550,7 +670,7 @@
             @click="runLiveQuery"
           >
             <Play :size="13" />
-            <span>{{ runningLive ? 'Running...' : 'Run Live Query' }}</span>
+            <span>{{ runningLive ? (multiProgressText || 'Running...') : (isMultiMeasureMode ? `Run Scale (${scaleMeasures.length})` : 'Run Live Query') }}</span>
           </button>
         </div>
 
@@ -572,14 +692,134 @@
           </div>
 
           <!-- Initial Skeleton Placeholder (fixed height prevents layout jump on first fetch) -->
-          <div v-else-if="runningLive && !liveResult" class="studio-step" style="min-height:440px;display:flex;flex-direction:column;gap:12px;padding:16px;">
+          <div v-else-if="runningLive && !liveResult && !multiResult" class="studio-step" style="min-height:440px;display:flex;flex-direction:column;gap:12px;padding:16px;">
             <div style="font-size:12.5px;color:var(--ink-muted);font-weight:500;">
-              Querying official {{ activeSourceObj.short }} via cached relay...
+              {{ multiProgressText || `Querying official ${activeSourceObj.short} via cached relay...` }}
             </div>
             <div class="skeleton-box" style="height:260px;width:100%;"></div>
             <div class="skeleton-box" style="height:24px;width:72%;"></div>
             <div class="skeleton-box" style="height:24px;width:90%;"></div>
             <div class="skeleton-box" style="height:24px;width:82%;"></div>
+          </div>
+
+          <!-- ── MULTI-MEASURE & COMPOSITE SCALE RESULTS ── -->
+          <div
+            v-else-if="multiResult && isMultiMeasureMode"
+            data-testid="multi-measure-results"
+            style="display:flex;flex-direction:column;gap:12px;"
+          >
+            <div class="studio-step" style="padding:11px 13px;">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
+                <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+                  <span class="badge badge-accent">{{ multiResult.measures.length }} measures combined</span>
+                  <span class="badge badge-ready">{{ multiScale?.unitLabel || 'Composite Scale' }}</span>
+                  <span class="badge">{{ multiMergedRows.length }} rows</span>
+                </div>
+                <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                  <button type="button" class="btn btn-primary btn-sm" data-testid="export-scale-csv" @click="exportMultiScaleCsv">
+                    <Download :size="13" />
+                    <span>Download Scale CSV</span>
+                  </button>
+                  <button type="button" class="btn btn-sm" data-testid="export-scale-json" @click="exportMultiScaleJson">
+                    JSON
+                  </button>
+                  <button type="button" class="btn btn-ghost btn-sm" @click="outputMode = 'code'">
+                    Combined Script →
+                  </button>
+                </div>
+              </div>
+              <div style="font-size:11.5px;color:var(--ink-muted);">
+                Weights, polarity, and scale method (<strong>Sum / Mean / 0–100 / Z-Score</strong>) recalculate live in your browser with zero extra NM-IBIS requests.
+              </div>
+            </div>
+
+            <!-- Multi-Measure / Composite Scale Choropleth Map -->
+            <div v-if="multiHasCountyFips" class="map-stage">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
+                <strong style="font-size:12.5px;">
+                  {{ multiMapLayer === '__scale__' ? `${multiScale?.unitLabel || 'Composite Scale'} Map` : multiLayerLabel(multiMapLayer) }}
+                </strong>
+                <div style="display:flex;align-items:center;gap:6px;">
+                  <label for="multi-map-layer" style="font-size:11px;font-weight:600;color:var(--ink-muted);">MAP LAYER:</label>
+                  <select id="multi-map-layer" v-model="multiMapLayer" data-testid="multi-map-layer-select" style="padding:4px 8px;border-radius:6px;border:1px solid var(--border-strong);">
+                    <option value="__scale__">★ Composite Scale ({{ multiScale?.unitLabel }})</option>
+                    <option v-for="m in multiResult.measures" :key="m.path" :value="m.path">{{ m.shortLabel }}</option>
+                  </select>
+                </div>
+              </div>
+
+              <svg
+                v-if="geo?.counties?.length"
+                :viewBox="mapViewBox"
+                data-testid="multi-result-map"
+                style="width:100%;height:auto;max-height:400px;display:block;"
+                role="img"
+                aria-label="Multi-measure composite scale choropleth"
+              >
+                <g v-for="c in geo.counties" :key="c.fips">
+                  <title>{{ multiCountyTitle(c.fips, c.name) }}</title>
+                  <path
+                    :d="c.path"
+                    :fill="multiCountyFill(c.fips)"
+                    :stroke="effectiveDark ? '#0f172a' : '#ffffff'"
+                    stroke-width="1.2"
+                    stroke-linejoin="round"
+                  />
+                  <text
+                    v-if="c.fips !== '35028' && multiCountyVal(c.fips) != null"
+                    :x="c.cx"
+                    :y="c.cy"
+                    text-anchor="middle"
+                    dominant-baseline="central"
+                    class="map-label-halo"
+                    :fill="multiLabelColor(c.fips)"
+                    :stroke="multiHaloColor(c.fips)"
+                    font-size="11"
+                    font-weight="700"
+                    pointer-events="none"
+                  >
+                    {{ shortNum(multiCountyVal(c.fips)) }}
+                  </text>
+                </g>
+              </svg>
+
+              <div class="legend-bar">
+                <span v-for="(bin, i) in multiColorBins" :key="i" class="legend-swatch">
+                  <span class="swatch-box" :style="{ background: bin.color }"></span>
+                  <span>{{ bin.label }}</span>
+                </span>
+              </div>
+            </div>
+
+            <!-- Wide Side-by-Side Comparison & Scale Table -->
+            <div class="data-table-wrap" style="max-height:440px;overflow:auto;">
+              <table class="data-table" data-testid="multi-measure-table">
+                <thead>
+                  <tr>
+                    <th class="num">#</th>
+                    <th>Area / Category</th>
+                    <th class="num" style="color:var(--accent);">{{ multiScale?.unitLabel || 'Scale' }}</th>
+                    <th v-for="m in multiResult.measures" :key="m.path" class="num" :title="m.title">
+                      {{ m.shortLabel }}
+                    </th>
+                    <th class="num">Cov.</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr v-for="row in multiMergedRows" :key="row.key">
+                    <td class="num" style="color:var(--ink-muted);">{{ row.rank ?? '—' }}</td>
+                    <td><strong>{{ row.label }}</strong></td>
+                    <td class="num" style="font-weight:700;color:var(--accent);">
+                      {{ row.score != null ? (scaleMethod === 'zscore' ? row.score.toFixed(2) : fmtNum(row.score)) : '—' }}
+                    </td>
+                    <td v-for="m in multiResult.measures" :key="m.path" class="num">
+                      {{ row.components[m.path] != null ? fmtNum(row.components[m.path]) : '—' }}
+                    </td>
+                    <td class="num" style="color:var(--ink-muted);">{{ row.coverage }}/{{ row.totalMeasures }}</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
           </div>
 
           <div v-else-if="!liveResult" class="studio-step" style="text-align:center;padding:38px 18px;min-height:240px;display:flex;flex-direction:column;align-items:center;justify-content:center;">
@@ -945,18 +1185,23 @@ import {
   History,
   Info,
   KeyRound,
+  Layers,
   Play,
+  Plus,
   RotateCcw,
   Search,
   Trash2,
+  X,
 } from 'lucide-vue-next';
 import {
   buildRelayQueryUrl,
   generateCurlCode,
+  generateMultiMeasureCode,
   generatePythonCode,
   generateRCode,
   generateSasCode,
 } from '../utils/queryCodegen.js';
+import { computeCompositeScale } from '../stats/biostats.js';
 import {
   DATA_SOURCES,
   buildExternalRelayUrl,
@@ -1171,6 +1416,139 @@ const runningLive = ref(false);
 const liveResult = ref(null);
 const liveError = ref('');
 const activeLiveSlice = ref('');
+
+// Multi-Measure & Composite Scale State
+const SCALE_METHODS = [
+  { id: 'sum', label: 'Sum', tip: 'Weighted sum across selected measures (best for additive sub-groups like language categories)' },
+  { id: 'mean', label: 'Mean', tip: 'Weighted average across selected measures' },
+  { id: 'minmax', label: '0–100 Scale', tip: 'Normalize each measure 0–100 across counties, then take weighted average' },
+  { id: 'zscore', label: 'Z-Score', tip: 'Standardize each measure (mean=0, SD=1) before averaging — ideal for mixed units' },
+];
+
+const SCALE_PRESETS = [
+  {
+    id: 'english-scale',
+    label: 'English < Very Well (4 Languages)',
+    method: 'sum',
+    items: [
+      { path: 'acs/ACSSocial/SpanNoEn.html', shortLabel: 'Spanish (< Very Well)', weight: 1, reverse: false },
+      { path: 'acs/ACSSocial/OthrNoEn.html', shortLabel: 'Other / Indigenous (< Very Well)', weight: 1, reverse: false },
+      { path: 'acs/ACSSocial/AsiaNoEn.html', shortLabel: 'Asian / Pacific Isl. (< Very Well)', weight: 1, reverse: false },
+      { path: 'acs/ACSSocial/EuroNoEn.html', shortLabel: 'Indo-European (< Very Well)', weight: 1, reverse: false },
+    ],
+  },
+  {
+    id: 'youth-activity',
+    label: 'Youth Activity Scale (0/5/7d)',
+    method: 'minmax',
+    items: [
+      { path: 'yrrs/PhysPA0/PhysPA0.html', shortLabel: 'Active 0 Days/Wk', weight: 1, reverse: true },
+      { path: 'yrrs/PhysPA5/PhysPA5.html', shortLabel: 'Active 5+ Days/Wk', weight: 1, reverse: false },
+      { path: 'yrrs/PhysPA7/PhysPA7.html', shortLabel: 'Active 7 Days/Wk', weight: 1, reverse: false },
+    ],
+  },
+  {
+    id: 'birthweight-scale',
+    label: 'Birthweight Scale',
+    method: 'mean',
+    items: [
+      { path: 'birth/BirthCntyBrthWt/BirthWtLowVLow.html', shortLabel: 'Low Birthweight (<2,500g)', weight: 1, reverse: false },
+      { path: 'birth/BirthCntyBrthWt/BirthWtVeryLow.html', shortLabel: 'Very Low (<1,500g)', weight: 1, reverse: false },
+    ],
+  },
+];
+
+const scaleMeasures = ref([]);
+const scaleMethod = ref('sum');
+const activePresetId = ref('');
+const multiResult = ref(null);
+const multiProgressText = ref('');
+const multiMapLayer = ref('__scale__');
+
+const isMultiMeasureMode = computed(
+  () => activeSourceId.value === 'nmibis' && scaleMeasures.value.length >= 2
+);
+
+function shortenMeasureTitle(title) {
+  return String(title || '')
+    .replace(/^American Community Survey\s*-\s*/i, '')
+    .replace(/^New Mexico's Behavioral Risk Factor Surveillance System \(BRFSS\) Data\s*-\s*/i, '')
+    .replace(/^YRRS Data Queries \(Odd-Numbered Years\)\s*-\s*/i, '')
+    .replace(/^Birth Data\s*-\s*/i, '')
+    .replace(/^Mortality Indicators\s*-\s*/i, '')
+    .replace(/^Estimated Population Counts by County\s*-\s*/i, '')
+    .slice(0, 44);
+}
+
+function addCurrentMeasureToScale() {
+  const b = selectedBuilder.value;
+  if (!b || scaleMeasures.value.length >= 6) return;
+  if (scaleMeasures.value.some((m) => m.path === b.path)) return;
+  activePresetId.value = '';
+  scaleMeasures.value.push({
+    path: b.path,
+    title: b.title,
+    shortLabel: shortenMeasureTitle(b.title),
+    weight: 1,
+    reverse: false,
+  });
+}
+
+function removeScaleMeasure(path) {
+  activePresetId.value = '';
+  scaleMeasures.value = scaleMeasures.value.filter((m) => m.path !== path);
+  if (scaleMeasures.value.length < 2) {
+    multiResult.value = null;
+  }
+}
+
+function clearScaleMeasures() {
+  activePresetId.value = '';
+  scaleMeasures.value = [];
+  multiResult.value = null;
+  multiMapLayer.value = '__scale__';
+}
+
+function applyScalePreset(preset) {
+  const builders = props.schemaIndex?.builders || [];
+  const resolved = preset.items
+    .map((it) => {
+      const b = builders.find((x) => x.path === it.path);
+      if (!b) return null;
+      return {
+        path: b.path,
+        title: b.title,
+        shortLabel: it.shortLabel || shortenMeasureTitle(b.title),
+        weight: it.weight ?? 1,
+        reverse: Boolean(it.reverse),
+      };
+    })
+    .filter(Boolean);
+  if (resolved.length < 2) {
+    emit('toast', 'Preset builders are not indexed in this schema.');
+    return;
+  }
+  activePresetId.value = preset.id;
+  scaleMethod.value = preset.method || 'sum';
+  scaleMeasures.value = resolved;
+  selectedPath.value = resolved[0].path;
+  geoMode.value = 'GeoCnty';
+  rowDim.value = 'GeoProxy';
+  colDim.value = 'None';
+  multiResult.value = null;
+  multiMapLayer.value = '__scale__';
+  emit('toast', `Loaded ${resolved.length}-measure scale: ${preset.label}`);
+}
+
+const scaleMeasureEntries = computed(() => {
+  const builders = props.schemaIndex?.builders || [];
+  return scaleMeasures.value
+    .map((m) => {
+      const builder = builders.find((b) => b.path === m.path);
+      return builder ? { ...m, builder, label: m.shortLabel } : null;
+    })
+    .filter(Boolean);
+});
 
 // Query History & Outdated State (capped in localStorage)
 const QUERY_HISTORY_KEY = 'nm-sibi-query-history-v1';
@@ -1557,6 +1935,13 @@ const generatedCode = computed(() => {
     );
   }
   if (!selectedBuilder.value) return '# Select an NM-IBIS dataset to generate code.';
+  if (isMultiMeasureMode.value && scaleMeasureEntries.value.length >= 2) {
+    const presetObj = SCALE_PRESETS.find((p) => p.id === activePresetId.value);
+    return generateMultiMeasureCode(activeLang.value, scaleMeasureEntries.value, queryConfig.value, {
+      method: scaleMethod.value,
+      label: presetObj?.label || `Custom ${scaleMeasureEntries.value.length}-Measure Scale`,
+    });
+  }
   if (activeLang.value === 'python') return generatePythonCode(selectedBuilder.value, queryConfig.value);
   if (activeLang.value === 'r') return generateRCode(selectedBuilder.value, queryConfig.value);
   if (activeLang.value === 'sas') return generateSasCode(selectedBuilder.value, queryConfig.value);
@@ -1602,6 +1987,56 @@ async function runLiveQuery() {
   outputMode.value = 'results';
   runningLive.value = true;
   liveError.value = '';
+  multiProgressText.value = '';
+
+  // Multi-measure polite sequential execution
+  if (isMultiMeasureMode.value && scaleMeasureEntries.value.length >= 2) {
+    try {
+      const fetched = [];
+      const entries = scaleMeasureEntries.value;
+      for (let i = 0; i < entries.length; i++) {
+        const entry = entries[i];
+        multiProgressText.value = `Fetching ${i + 1}/${entries.length}: ${entry.shortLabel}...`;
+        const b = entry.builder;
+        const bYears = b.years?.length ? b.years.map((y) => y[0]) : selectedYears.value;
+        const useYears = selectedYears.value.filter((y) => bYears.includes(y));
+        const cfg = {
+          ...queryConfig.value,
+          yearDim: b.year_dim || 'Year',
+          years: useYears.length ? useYears : bYears.slice(0, Math.min(3, bYears.length)),
+          colDim: 'None',
+        };
+        const url = buildRelayQueryUrl(b, cfg, '/api/query');
+        const res = await fetch(url);
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok) {
+          throw new Error(`${entry.shortLabel}: ${data.detail || `HTTP ${res.status}`}`);
+        }
+        fetched.push({
+          path: b.path,
+          title: b.title,
+          shortLabel: entry.shortLabel,
+          official_builder_url: data.official_builder_url || b.builder_url,
+          cache_status: data.cache_status || 'OK',
+          records: data.records || [],
+        });
+      }
+      multiResult.value = {
+        fetched_at: new Date().toISOString(),
+        measures: fetched,
+      };
+      multiMapLayer.value = '__scale__';
+      emit('toast', `Combined ${fetched.length} official NM-IBIS measures into live scale.`);
+    } catch (err) {
+      liveError.value = err.message || 'Could not complete multi-measure query.';
+    } finally {
+      runningLive.value = false;
+      multiProgressText.value = '';
+    }
+    return;
+  }
+
+  multiResult.value = null;
   const snapshot = buildQuerySnapshot();
   const signature = JSON.stringify(snapshot);
   const meta = {
@@ -1825,7 +2260,168 @@ async function copyCode() {
 
 function downloadCode() {
   if (!selectedBuilder.value) return;
-  triggerDownload(`${slugBase()}_nm_ibis${activeLangMeta.value.ext}`, generatedCode.value, activeLangMeta.value.mime);
-  emit('toast', `Downloaded ${slugBase()}_nm_ibis${activeLangMeta.value.ext}.`);
+  const fname = isMultiMeasureMode.value
+    ? `nm_ibis_multi_measure_scale${activeLangMeta.value.ext}`
+    : `${slugBase()}_nm_ibis${activeLangMeta.value.ext}`;
+  triggerDownload(fname, generatedCode.value, activeLangMeta.value.mime);
+  emit('toast', `Downloaded ${fname}.`);
+}
+
+// ── Multi-Measure Composite Scale Computation & Map/Export Helpers ──
+const multiRowLabels = computed(() => {
+  const labels = {};
+  for (const m of multiResult.value?.measures || []) {
+    for (const r of m.records || []) {
+      const k = r.fips || r.category_code || r.category_title;
+      if (k && !labels[k]) labels[k] = r.category_title || r.category_code || k;
+    }
+  }
+  return labels;
+});
+
+const multiHasCountyFips = computed(() =>
+  (multiResult.value?.measures || []).some((m) => (m.records || []).some((r) => Boolean(r.fips)))
+);
+
+const multiScale = computed(() => {
+  if (!multiResult.value?.measures?.length) return null;
+  const weightMap = Object.fromEntries(scaleMeasures.value.map((m) => [m.path, m]));
+  const seriesList = multiResult.value.measures.map((m) => {
+    const cfg = weightMap[m.path] || {};
+    const valuesByKey = {};
+    for (const r of m.records || []) {
+      const k = r.fips || r.category_code || r.category_title;
+      if (!k) continue;
+      if (valuesByKey[k] === undefined && r.value != null) {
+        valuesByKey[k] = r.value;
+      }
+    }
+    return {
+      key: m.path,
+      label: m.shortLabel,
+      weight: cfg.weight ?? 1,
+      reverse: Boolean(cfg.reverse),
+      valuesByKey,
+    };
+  });
+  return computeCompositeScale(seriesList, { method: scaleMethod.value, minCoverage: 1 });
+});
+
+const multiMergedRows = computed(() => {
+  if (!multiScale.value) return [];
+  const labels = multiRowLabels.value;
+  return Object.values(multiScale.value.byKey)
+    .map((entry) => ({
+      ...entry,
+      label: labels[entry.key] || entry.key,
+    }))
+    .sort((a, b) => {
+      if (a.score == null && b.score == null) return a.label.localeCompare(b.label);
+      if (a.score == null) return 1;
+      if (b.score == null) return -1;
+      return b.score - a.score;
+    });
+});
+
+function multiLayerLabel(layerKey) {
+  const found = (multiResult.value?.measures || []).find((m) => m.path === layerKey);
+  return found ? found.shortLabel : layerKey;
+}
+
+function multiCountyVal(fips) {
+  const entry = multiScale.value?.byKey?.[fips];
+  if (!entry) return null;
+  if (multiMapLayer.value === '__scale__') return entry.score;
+  return entry.components?.[multiMapLayer.value] ?? null;
+}
+
+const multiColorBins = computed(() => {
+  const vals = (props.geo?.counties || [])
+    .map((c) => multiCountyVal(c.fips))
+    .filter((v) => v != null && Number.isFinite(v))
+    .sort((a, b) => a - b);
+  if (!vals.length) return [];
+  const q = (p) => vals[Math.min(vals.length - 1, Math.floor(p * vals.length))];
+  const b = [vals[0], q(0.2), q(0.4), q(0.6), q(0.8), vals[vals.length - 1]];
+  return PALETTE.map((color, i) => ({
+    color,
+    max: b[i + 1],
+    label: `${shortNum(b[i])}–${shortNum(b[i + 1])}`,
+  }));
+});
+
+function multiCountyFill(fips) {
+  const v = multiCountyVal(fips);
+  if (v == null || !multiColorBins.value.length) return effectiveDark.value ? '#334155' : '#e2e8f0';
+  for (let i = 0; i < multiColorBins.value.length; i++) {
+    if (v <= multiColorBins.value[i].max || i === multiColorBins.value.length - 1) return multiColorBins.value[i].color;
+  }
+  return PALETTE[2];
+}
+
+function multiLabelColor(fips) {
+  const f = multiCountyFill(fips);
+  return f === '#2563eb' || f === '#1e3a8a' ? '#ffffff' : '#0f172a';
+}
+
+function multiHaloColor(fips) {
+  const f = multiCountyFill(fips);
+  return f === '#2563eb' || f === '#1e3a8a' ? 'rgba(15,23,42,0.72)' : 'rgba(255,255,255,0.88)';
+}
+
+function multiCountyTitle(fips, name) {
+  const entry = multiScale.value?.byKey?.[fips];
+  if (!entry) return `${name} County: No data`;
+  const parts = [`${name} County — ${multiScale.value?.unitLabel}: ${entry.score ?? 'N/A'}`];
+  for (const m of multiResult.value?.measures || []) {
+    const cv = entry.components?.[m.path];
+    parts.push(`${m.shortLabel}: ${cv != null ? fmtNum(cv) : 'N/A'}`);
+  }
+  return parts.join(' | ');
+}
+
+function exportMultiScaleCsv() {
+  if (!multiResult.value || !multiMergedRows.value.length) return;
+  const measures = multiResult.value.measures;
+  const headers = [
+    'rank',
+    'key',
+    'area',
+    `composite_scale_${scaleMethod.value}`,
+    ...measures.map((m) => m.shortLabel),
+    'coverage',
+  ];
+  const rows = multiMergedRows.value.map((r) => [
+    r.rank ?? '',
+    r.key,
+    r.label,
+    r.score ?? '',
+    ...measures.map((m) => r.components[m.path] ?? ''),
+    `${r.coverage}/${r.totalMeasures}`,
+  ]);
+  triggerDownload(`nm_ibis_scale_${scaleMethod.value}.csv`, serializeCsv(headers, rows));
+  emit('toast', `Exported ${rows.length} rows (${measures.length} measures + composite scale) to CSV.`);
+}
+
+function exportMultiScaleJson() {
+  if (!multiResult.value) return;
+  const payload = {
+    scale_method: scaleMethod.value,
+    scale_label: multiScale.value?.unitLabel,
+    fetched_at: multiResult.value.fetched_at,
+    measures: multiResult.value.measures.map((m) => ({
+      path: m.path,
+      title: m.title,
+      short_label: m.shortLabel,
+      official_builder_url: m.official_builder_url,
+    })),
+    rows: multiMergedRows.value,
+  };
+  triggerDownload(
+    `nm_ibis_scale_${scaleMethod.value}.json`,
+    JSON.stringify(payload, null, 2),
+    'application/json;charset=utf-8;'
+  );
+  emit('toast', 'Downloaded multi-measure composite scale JSON.');
 }
 </script>

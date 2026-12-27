@@ -147,6 +147,60 @@ FALLBACK_BUILDERS: dict[str, dict[str, Any]] = {
     },
 }
 
+# Related sibling sub-measure views attached to parent Indicators as extra county tabs
+# (e.g. breaking "Speak English Less than Very Well" into language-group sub-measures).
+SIBLING_SUBMEASURES: list[dict[str, Any]] = [
+    {
+        "indicator": "PopDemoEngNoWell",
+        "view_name": "PopDemoEngNoWell.SpanNoEn.Cnty",
+        "builder": "acs/ACSSocial/SpanNoEn.html",
+        "county_years": 1,
+        "unit_hint": "Percentage Age 5+ (Spanish & English < Very Well)",
+    },
+    {
+        "indicator": "PopDemoEngNoWell",
+        "view_name": "PopDemoEngNoWell.OthrNoEn.Cnty",
+        "builder": "acs/ACSSocial/OthrNoEn.html",
+        "county_years": 1,
+        "unit_hint": "Percentage Age 5+ (Other / Indigenous & English < Very Well)",
+    },
+    {
+        "indicator": "PopDemoEngNoWell",
+        "view_name": "PopDemoEngNoWell.AsiaNoEn.Cnty",
+        "builder": "acs/ACSSocial/AsiaNoEn.html",
+        "county_years": 1,
+        "unit_hint": "Percentage Age 5+ (Asian / Pacific Isl. & English < Very Well)",
+    },
+    {
+        "indicator": "PopDemoEngNoWell",
+        "view_name": "PopDemoEngNoWell.EuroNoEn.Cnty",
+        "builder": "acs/ACSSocial/EuroNoEn.html",
+        "county_years": 1,
+        "unit_hint": "Percentage Age 5+ (Other Indo-European & English < Very Well)",
+    },
+    {
+        "indicator": "LowBirthWt",
+        "view_name": "LowBirthWt.VeryLow.Cnty",
+        "builder": "birth/BirthCntyBrthWt/BirthWtVeryLow.html",
+        "county_years": 3,
+        "unit_hint": "Percentage of Live Births (<1,500g)",
+    },
+    {
+        "indicator": "PhysicalActYouth",
+        "view_name": "PhysicalActYouth.PA7.Cnty",
+        "builder": "yrrs/PhysPA7/PhysPA7.html",
+        "county_years": 1,
+        "unit_hint": "Percentage of High School Students (Active 7 Days/Wk)",
+    },
+    {
+        "indicator": "PhysicalActYouth",
+        "view_name": "PhysicalActYouth.PA0.Cnty",
+        "builder": "yrrs/PhysPA0/PhysPA0.html",
+        "county_years": 1,
+        "unit_hint": "Percentage of High School Students (Active 0 Days/Wk)",
+    },
+]
+
 
 def inspect_builder_form(html_text: str) -> dict[str, Any]:
     """Parse live IBIS-Q builder form inputs (handling both <select> and checkbox years)."""
@@ -572,20 +626,90 @@ def backfill_indicator(
     return summary
 
 
+def backfill_sibling_submeasure(
+    conn,
+    spec: dict[str, Any],
+    delay: float = 2.5,
+    force: bool = False,
+) -> dict[str, Any]:
+    ind_name = spec["indicator"]
+    vname = spec["view_name"]
+    existing = conn.execute(
+        "SELECT COALESCE(record_count, 0) FROM views WHERE view_name = ? AND status = 'done'",
+        (vname,),
+    ).fetchone()
+    if existing and existing[0] > 0 and not force:
+        return {"view_name": vname, "skipped": True, "reason": f"already has {existing[0]} rows"}
+
+    builder_path = spec["builder"]
+    builder_url = f"{IBIS_BASE}query/builder/{builder_path}"
+    timeout = httpx.Timeout(connect=12.0, read=30.0, write=12.0, pool=12.0)
+
+    with httpx.Client(headers={"User-Agent": UA}, timeout=timeout, follow_redirects=False) as client:
+        r_meta = client.get(builder_url)
+        if r_meta.status_code in (429, 503):
+            return {"view_name": vname, "blocked": True, "reason": f"HTTP {r_meta.status_code}"}
+        if r_meta.status_code >= 400:
+            return {"view_name": vname, "error": f"builder HTTP {r_meta.status_code}"}
+        meta = inspect_builder_form(decode_ibis_html(r_meta.content, r_meta.headers.get("content-type", "")))
+
+    years = meta["years"]
+    n_yr = max(1, int(spec.get("county_years", 1)))
+    cnty_years = years[:n_yr]
+    time.sleep(delay * random.uniform(0.85, 1.2))
+    with httpx.Client(headers={"User-Agent": UA}, timeout=timeout, follow_redirects=False) as client:
+        res = execute_slice(client, builder_path, meta, "GeoCnty", "GeoProxy", cnty_years)
+    if res["status"] == "MOD_QOS_BLOCKED":
+        return {"view_name": vname, "blocked": True, "reason": "MOD_QOS_BLOCKED"}
+    if not res["records"]:
+        return {"view_name": vname, "rows": 0, "status": res["status"]}
+
+    n = store_view_records(
+        conn,
+        ind_name,
+        vname,
+        "county",
+        builder_url,
+        res["records"],
+        format_period_label(cnty_years),
+        "",
+        None,
+        "",
+    )
+    return {"view_name": vname, "builder": builder_path, "rows": n}
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description="Polite IBIS-Q fallback backfill for upstream-broken Layer-1 indicators")
     ap.add_argument("--indicator", type=str, default="", help="Only backfill a single indicator name")
+    ap.add_argument("--siblings", action="store_true", help="Backfill sibling sub-measure county views (e.g. language groups)")
     ap.add_argument("--delay", type=float, default=3.0, help="Base delay in seconds between IBIS-Q requests")
     ap.add_argument("--force", action="store_true", help="Re-fetch even if indicator already has rows")
     args = ap.parse_args()
 
-    targets = (
-        {args.indicator: FALLBACK_BUILDERS[args.indicator]}
-        if args.indicator
-        else FALLBACK_BUILDERS
-    )
     conn = get_conn()
     try:
+        if args.siblings:
+            specs = [
+                s for s in SIBLING_SUBMEASURES
+                if not args.indicator or s["indicator"] == args.indicator
+            ]
+            for idx, spec in enumerate(specs, 1):
+                print(f"[{idx}/{len(specs)}] {spec['view_name']} -> {spec['builder']} ...", flush=True)
+                out = backfill_sibling_submeasure(conn, spec, delay=args.delay, force=args.force)
+                print(f"    {json.dumps(out)}", flush=True)
+                if out.get("blocked"):
+                    print("Hit mod_qos rate limit — stopping politely.", flush=True)
+                    break
+                if idx < len(specs) and not out.get("skipped"):
+                    time.sleep(args.delay * random.uniform(0.9, 1.25))
+            return
+
+        targets = (
+            {args.indicator: FALLBACK_BUILDERS[args.indicator]}
+            if args.indicator
+            else FALLBACK_BUILDERS
+        )
         for idx, (ind, cfg) in enumerate(targets.items(), 1):
             print(f"[{idx}/{len(targets)}] {ind} -> {cfg['builder']} ...", flush=True)
             out = backfill_indicator(conn, ind, cfg, delay=args.delay, force=args.force)

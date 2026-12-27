@@ -4,6 +4,7 @@ import {
   byarPoissonCI,
   checkReliability,
   compareRates,
+  computeCompositeScale,
   correlateIndicators,
   disparityMetrics,
   formatPValue,
@@ -166,5 +167,49 @@ describe('biostats.js — epidemiological & statistical precision', () => {
     expect(res.maxMinRatio).toBeCloseTo(180 / 25, 4);
     expect(res.indexOfDisparity).toBeGreaterThan(200);
     expect(formatPValue(0.00001)).toBe('p < 0.0001');
+  });
+
+  it('computeCompositeScale computes exact sum, weighted mean, 0-100 minmax (with reverse), and z-score scales', () => {
+    const series = [
+      {
+        key: 'spanish',
+        label: 'Spanish (< Very Well)',
+        weight: 1,
+        reverse: false,
+        valuesByKey: { '35001': 5.0, '35013': 12.0, '35031': 2.0 },
+      },
+      {
+        key: 'other',
+        label: 'Other / Indigenous (< Very Well)',
+        weight: 1,
+        reverse: false,
+        valuesByKey: { '35001': 1.0, '35013': 0.5, '35031': 14.0 },
+      },
+    ];
+
+    const sumRes = computeCompositeScale(series, { method: 'sum' });
+    expect(sumRes.ok).toBe(true);
+    expect(sumRes.byKey['35031'].score).toBeCloseTo(16.0, 2);
+    expect(sumRes.byKey['35013'].score).toBeCloseTo(12.5, 2);
+    expect(sumRes.byKey['35001'].score).toBeCloseTo(6.0, 2);
+    expect(sumRes.ranked[0].key).toBe('35031');
+
+    const meanRes = computeCompositeScale(series, { method: 'mean' });
+    expect(meanRes.byKey['35031'].score).toBeCloseTo(8.0, 2);
+
+    const mmRes = computeCompositeScale(
+      [
+        { key: 'a', label: 'A', weight: 1, reverse: false, valuesByKey: { c1: 0, c2: 50, c3: 100 } },
+        { key: 'b', label: 'B', weight: 1, reverse: true, valuesByKey: { c1: 100, c2: 50, c3: 0 } },
+      ],
+      { method: 'minmax' }
+    );
+    expect(mmRes.byKey.c3.score).toBeCloseTo(100, 2);
+    expect(mmRes.byKey.c2.score).toBeCloseTo(50, 2);
+    expect(mmRes.byKey.c1.score).toBeCloseTo(0, 2);
+
+    const zRes = computeCompositeScale(series, { method: 'zscore' });
+    expect(zRes.ok).toBe(true);
+    expect(zRes.byKey['35031'].score).toBeGreaterThan(zRes.byKey['35001'].score);
   });
 });

@@ -726,3 +726,136 @@ export function formatPValue(p) {
   if (p < 0.01) return `p = ${p.toFixed(3)}`;
   return `p = ${p.toFixed(2)}`;
 }
+
+/**
+ * Combine 2+ county-level (or category-level) measures into a composite / weighted scale.
+ *
+ * seriesList: Array<{
+ *   key: string,
+ *   label: string,
+ *   weight?: number,
+ *   reverse?: boolean,
+ *   valuesByKey: Record<string, number | null>
+ * }>
+ * options: { method?: 'sum' | 'mean' | 'minmax' | 'zscore', minCoverage?: number }
+ */
+export function computeCompositeScale(seriesList, options = {}) {
+  const method = ['sum', 'mean', 'minmax', 'zscore'].includes(options.method)
+    ? options.method
+    : 'sum';
+  const minCoverage = Math.max(1, Number(options.minCoverage || 1));
+
+  const items = (seriesList || [])
+    .map((s) => ({
+      key: String(s.key),
+      label: String(s.label || s.key),
+      weight: Number.isFinite(Number(s.weight)) && Number(s.weight) > 0 ? Number(s.weight) : 1,
+      reverse: Boolean(s.reverse),
+      valuesByKey: s.valuesByKey || {},
+    }))
+    .filter((s) => Object.keys(s.valuesByKey).length > 0);
+
+  if (items.length === 0) {
+    return { ok: false, reason: 'No measure values available to build a scale.', byKey: {}, ranked: [], measureStats: [] };
+  }
+
+  const allKeys = new Set();
+  const measureStats = items.map((item) => {
+    const vals = [];
+    for (const [k, raw] of Object.entries(item.valuesByKey)) {
+      allKeys.add(k);
+      if (raw != null && Number.isFinite(Number(raw))) vals.push(Number(raw));
+    }
+    const n = vals.length;
+    const mean = n ? vals.reduce((a, b) => a + b, 0) / n : null;
+    const variance = n ? vals.reduce((s, v) => s + (v - mean) ** 2, 0) / n : null;
+    const sd = variance != null ? Math.sqrt(variance) : null;
+    const min = n ? Math.min(...vals) : null;
+    const max = n ? Math.max(...vals) : null;
+    return {
+      key: item.key,
+      label: item.label,
+      weight: item.weight,
+      reverse: item.reverse,
+      n,
+      mean,
+      sd,
+      min,
+      max,
+    };
+  });
+
+  const byKey = {};
+  const ranked = [];
+
+  for (const rowKey of allKeys) {
+    let weightedSum = 0;
+    let weightTotal = 0;
+    let coverage = 0;
+    const components = {};
+
+    for (let i = 0; i < items.length; i++) {
+      const item = items[i];
+      const st = measureStats[i];
+      const raw = item.valuesByKey[rowKey];
+      const val = raw != null && Number.isFinite(Number(raw)) ? Number(raw) : null;
+      components[item.key] = val;
+      if (val == null) continue;
+
+      let transformed = val;
+      if (method === 'minmax') {
+        const span = st.max != null && st.min != null ? st.max - st.min : 0;
+        const norm = span > 0 ? ((val - st.min) / span) * 100 : 50;
+        transformed = item.reverse ? 100 - norm : norm;
+      } else if (method === 'zscore') {
+        const z = st.sd != null && st.sd > 0 ? (val - st.mean) / st.sd : 0;
+        transformed = item.reverse ? -z : z;
+      }
+
+      weightedSum += item.weight * transformed;
+      weightTotal += item.weight;
+      coverage += 1;
+    }
+
+    let score = null;
+    if (coverage >= minCoverage && weightTotal > 0) {
+      if (method === 'sum') {
+        score = weightedSum;
+      } else {
+        score = weightedSum / weightTotal;
+      }
+      score = Number(score.toFixed(method === 'zscore' ? 3 : 2));
+    }
+
+    const entry = {
+      key: rowKey,
+      score,
+      coverage,
+      totalMeasures: items.length,
+      components,
+    };
+    byKey[rowKey] = entry;
+    if (score != null) ranked.push(entry);
+  }
+
+  ranked.sort((a, b) => b.score - a.score);
+  ranked.forEach((r, idx) => {
+    r.rank = idx + 1;
+  });
+
+  const unitMap = {
+    sum: 'Additive Composite Sum',
+    mean: 'Weighted Mean',
+    minmax: '0–100 Weighted Scale',
+    zscore: 'Standardized Z-Score Index',
+  };
+
+  return {
+    ok: ranked.length > 0,
+    method,
+    unitLabel: unitMap[method],
+    measureStats,
+    byKey,
+    ranked,
+  };
+}

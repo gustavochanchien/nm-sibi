@@ -220,6 +220,13 @@ def humanize_view_label(view_name: str, dim: str) -> str:
         "acutechron": "Acute vs. Chronic",
         "pridiagnosis": "Primary Diagnosis",
         "alldiagnoses": "All Diagnoses",
+        "spannoen": "Spanish (< Very Well)",
+        "othrnoen": "Other / Indigenous (< Very Well)",
+        "asianoen": "Asian / Pacific Isl. (< Very Well)",
+        "euronoen": "Indo-European (< Very Well)",
+        "verylow": "Very Low (<1,500g)",
+        "pa7": "Active 7 Days/Wk",
+        "pa0": "Active 0 Days/Wk",
     }
     labels = []
     for p in parts:
@@ -270,7 +277,7 @@ def main():
     for ind in inds:
         name = ind["name"]
         vrows = cur.execute(
-            "SELECT * FROM views WHERE indicator_name = ? ORDER BY dimension_type, view_name",
+            "SELECT * FROM views WHERE indicator_name = ? ORDER BY dimension_type, LENGTH(view_name), view_name",
             (name,),
         ).fetchall()
         harvested_views = [v for v in vrows if v["status"] == "done" and v["record_count"] > 0]

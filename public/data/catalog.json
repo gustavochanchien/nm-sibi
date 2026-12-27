@@ -2,8 +2,8 @@
   "source": "NM-IBIS (https://ibis.doh.nm.gov/)",
   "total_indicators": 153,
   "ready_indicators": 149,
-  "total_views": 877,
-  "harvested_views": 877,
+  "total_views": 884,
+  "harvested_views": 884,
   "indicators": [
     {
       "name": "AlcoholRelatedDthLiver",
@@ -201,8 +201,8 @@
       "rate_base": 100,
       "higher_is_better": false,
       "keywords": "baby infant maternal ob pregnancy prenatal teen",
-      "total_views": 9,
-      "harvested_views": 3,
+      "total_views": 10,
+      "harvested_views": 4,
       "dimensions": [
         "county",
         "raceth",
@@ -2907,8 +2907,8 @@
       "rate_base": 100,
       "higher_is_better": false,
       "keywords": "",
-      "total_views": 4,
-      "harvested_views": 2,
+      "total_views": 8,
+      "harvested_views": 6,
       "dimensions": [
         "county",
         "year"
@@ -3148,8 +3148,8 @@
       "rate_base": 100,
       "higher_is_better": false,
       "keywords": "",
-      "total_views": 4,
-      "harvested_views": 3,
+      "total_views": 6,
+      "harvested_views": 5,
       "dimensions": [
         "county",
         "raceth",

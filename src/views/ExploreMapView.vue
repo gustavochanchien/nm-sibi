@@ -34,6 +34,29 @@
     </div>
 
     <template v-else>
+      <!-- Sibling Sub-Measure Tabs (shown when an indicator has multiple county sub-measures/breakdowns) -->
+      <div
+        v-if="countyViews.length > 1"
+        class="topic-pills"
+        data-testid="indicator-submeasure-tabs"
+        role="tablist"
+        aria-label="Indicator Sub-Measures"
+        style="margin-bottom:10px;"
+      >
+        <button
+          v-for="v in countyViews"
+          :key="v.view_name"
+          type="button"
+          role="tab"
+          :aria-selected="selectedViewName === v.view_name"
+          class="pill"
+          :class="selectedViewName === v.view_name ? 'active' : ''"
+          @click="selectedViewName = v.view_name"
+        >
+          {{ v.view_label || v.view_name }}
+        </button>
+      </div>
+
       <!-- Filter Controls -->
       <div class="control-row">
         <div v-if="countyViews.length > 1" class="field-group">
