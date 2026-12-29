@@ -3,7 +3,7 @@
   "total_indicators": 153,
   "ready_indicators": 35,
   "total_views": 870,
-  "harvested_views": 90,
+  "harvested_views": 135,
   "indicators": [
     {
       "name": "AlcoholRelatedDthLiver",
@@ -150,9 +150,10 @@
       "higher_is_better": false,
       "keywords": "emergency room er visits hospitalization preventable primary care",
       "total_views": 9,
-      "harvested_views": 3,
+      "harvested_views": 6,
       "dimensions": [
-        "county"
+        "county",
+        "urban_rural"
       ],
       "is_ready": true,
       "upstream_unavailable": false
@@ -173,9 +174,10 @@
       "higher_is_better": false,
       "keywords": "emergency room er visits hospitalization preventable primary care",
       "total_views": 9,
-      "harvested_views": 3,
+      "harvested_views": 6,
       "dimensions": [
-        "county"
+        "county",
+        "urban_rural"
       ],
       "is_ready": true,
       "upstream_unavailable": false
@@ -220,10 +222,11 @@
       "higher_is_better": false,
       "keywords": "mammogram oncology screening tumor",
       "total_views": 7,
-      "harvested_views": 3,
+      "harvested_views": 4,
       "dimensions": [
         "county",
         "raceth",
+        "urban_rural",
         "year"
       ],
       "is_ready": true,
@@ -246,10 +249,11 @@
       "higher_is_better": false,
       "keywords": "mammogram oncology screening tumor",
       "total_views": 7,
-      "harvested_views": 3,
+      "harvested_views": 4,
       "dimensions": [
         "county",
         "raceth",
+        "urban_rural",
         "year"
       ],
       "is_ready": true,
@@ -272,9 +276,11 @@
       "higher_is_better": false,
       "keywords": "mammogram oncology screening tumor",
       "total_views": 8,
-      "harvested_views": 2,
+      "harvested_views": 4,
       "dimensions": [
         "county",
+        "raceth",
+        "urban_rural",
         "year"
       ],
       "is_ready": true,
@@ -297,9 +303,11 @@
       "higher_is_better": false,
       "keywords": "mammogram oncology screening tumor",
       "total_views": 10,
-      "harvested_views": 4,
+      "harvested_views": 6,
       "dimensions": [
         "county",
+        "raceth",
+        "urban_rural",
         "year"
       ],
       "is_ready": true,
@@ -394,9 +402,11 @@
       "higher_is_better": false,
       "keywords": "mammogram oncology screening tumor",
       "total_views": 7,
-      "harvested_views": 2,
+      "harvested_views": 4,
       "dimensions": [
         "county",
+        "raceth",
+        "urban_rural",
         "year"
       ],
       "is_ready": true,
@@ -419,9 +429,11 @@
       "higher_is_better": false,
       "keywords": "mammogram oncology screening tumor",
       "total_views": 8,
-      "harvested_views": 2,
+      "harvested_views": 4,
       "dimensions": [
         "county",
+        "raceth",
+        "urban_rural",
         "year"
       ],
       "is_ready": true,
@@ -444,9 +456,11 @@
       "higher_is_better": false,
       "keywords": "mammogram oncology screening tumor",
       "total_views": 7,
-      "harvested_views": 2,
+      "harvested_views": 4,
       "dimensions": [
         "county",
+        "raceth",
+        "urban_rural",
         "year"
       ],
       "is_ready": true,
@@ -469,9 +483,11 @@
       "higher_is_better": true,
       "keywords": "mammogram oncology screening tumor",
       "total_views": 11,
-      "harvested_views": 2,
+      "harvested_views": 4,
       "dimensions": [
         "county",
+        "raceth",
+        "urban_rural",
         "year"
       ],
       "is_ready": true,
@@ -495,9 +511,11 @@
       "higher_is_better": true,
       "keywords": "mammogram oncology screening tumor",
       "total_views": 11,
-      "harvested_views": 2,
+      "harvested_views": 4,
       "dimensions": [
         "county",
+        "raceth",
+        "urban_rural",
         "year"
       ],
       "is_ready": true,
@@ -520,9 +538,11 @@
       "higher_is_better": true,
       "keywords": "mammogram oncology screening tumor",
       "total_views": 9,
-      "harvested_views": 2,
+      "harvested_views": 4,
       "dimensions": [
         "county",
+        "raceth",
+        "urban_rural",
         "year"
       ],
       "is_ready": true,
@@ -545,9 +565,10 @@
       "higher_is_better": false,
       "keywords": "a1c blood sugar chronic diabetes",
       "total_views": 8,
-      "harvested_views": 2,
+      "harvested_views": 4,
       "dimensions": [
         "county",
+        "raceth",
         "year"
       ],
       "is_ready": true,
@@ -570,9 +591,10 @@
       "higher_is_better": false,
       "keywords": "a1c blood sugar chronic diabetes",
       "total_views": 8,
-      "harvested_views": 2,
+      "harvested_views": 4,
       "dimensions": [
         "county",
+        "raceth",
         "year"
       ],
       "is_ready": true,
@@ -595,9 +617,11 @@
       "higher_is_better": false,
       "keywords": "a1c blood sugar chronic diabetes",
       "total_views": 10,
-      "harvested_views": 3,
+      "harvested_views": 7,
       "dimensions": [
         "county",
+        "raceth",
+        "urban_rural",
         "year"
       ],
       "is_ready": true,
@@ -645,9 +669,10 @@
       "higher_is_better": false,
       "keywords": "fentanyl heroin meth opioid overdose poisoning substance",
       "total_views": 4,
-      "harvested_views": 2,
+      "harvested_views": 3,
       "dimensions": [
         "county",
+        "raceth",
         "year"
       ],
       "is_ready": true,
@@ -670,9 +695,10 @@
       "higher_is_better": false,
       "keywords": "gun homicide injury violence",
       "total_views": 11,
-      "harvested_views": 2,
+      "harvested_views": 4,
       "dimensions": [
         "county",
+        "raceth",
         "year"
       ],
       "is_ready": true,
@@ -695,9 +721,10 @@
       "higher_is_better": true,
       "keywords": "",
       "total_views": 7,
-      "harvested_views": 3,
+      "harvested_views": 5,
       "dimensions": [
         "county",
+        "raceth",
         "year"
       ],
       "is_ready": true,
@@ -720,9 +747,10 @@
       "higher_is_better": true,
       "keywords": "baby infant maternal ob pregnancy prenatal teen",
       "total_views": 7,
-      "harvested_views": 2,
+      "harvested_views": 4,
       "dimensions": [
         "county",
+        "raceth",
         "year"
       ],
       "is_ready": true,
@@ -745,9 +773,10 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 5,
-      "harvested_views": 3,
+      "harvested_views": 4,
       "dimensions": [
         "county",
+        "raceth",
         "year"
       ],
       "is_ready": true,
@@ -770,9 +799,10 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 9,
-      "harvested_views": 3,
+      "harvested_views": 4,
       "dimensions": [
         "county",
+        "raceth",
         "year"
       ],
       "is_ready": true,
@@ -897,9 +927,10 @@
       "higher_is_better": false,
       "keywords": "congenital infectious std sti",
       "total_views": 4,
-      "harvested_views": 2,
+      "harvested_views": 3,
       "dimensions": [
         "county",
+        "raceth",
         "year"
       ],
       "is_ready": true,
