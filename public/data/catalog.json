@@ -1,9 +1,9 @@
 {
   "source": "NM-IBIS (https://ibis.doh.nm.gov/)",
   "total_indicators": 153,
-  "ready_indicators": 35,
+  "ready_indicators": 65,
   "total_views": 870,
-  "harvested_views": 135,
+  "harvested_views": 180,
   "indicators": [
     {
       "name": "AlcoholRelatedDthLiver",
@@ -565,10 +565,11 @@
       "higher_is_better": false,
       "keywords": "a1c blood sugar chronic diabetes",
       "total_views": 8,
-      "harvested_views": 4,
+      "harvested_views": 5,
       "dimensions": [
         "county",
         "raceth",
+        "urban_rural",
         "year"
       ],
       "is_ready": true,
@@ -591,10 +592,11 @@
       "higher_is_better": false,
       "keywords": "a1c blood sugar chronic diabetes",
       "total_views": 8,
-      "harvested_views": 4,
+      "harvested_views": 5,
       "dimensions": [
         "county",
         "raceth",
+        "urban_rural",
         "year"
       ],
       "is_ready": true,
@@ -695,10 +697,11 @@
       "higher_is_better": false,
       "keywords": "gun homicide injury violence",
       "total_views": 11,
-      "harvested_views": 4,
+      "harvested_views": 5,
       "dimensions": [
         "county",
         "raceth",
+        "urban_rural",
         "year"
       ],
       "is_ready": true,
@@ -721,10 +724,11 @@
       "higher_is_better": true,
       "keywords": "",
       "total_views": 7,
-      "harvested_views": 5,
+      "harvested_views": 6,
       "dimensions": [
         "county",
         "raceth",
+        "urban_rural",
         "year"
       ],
       "is_ready": true,
@@ -747,10 +751,11 @@
       "higher_is_better": true,
       "keywords": "baby infant maternal ob pregnancy prenatal teen",
       "total_views": 7,
-      "harvested_views": 4,
+      "harvested_views": 5,
       "dimensions": [
         "county",
         "raceth",
+        "urban_rural",
         "year"
       ],
       "is_ready": true,
@@ -953,9 +958,11 @@
       "higher_is_better": false,
       "keywords": "binge cirrhosis drinking dwi liver substance",
       "total_views": 4,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -1083,9 +1090,11 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 14,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -1104,9 +1113,11 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 2,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -1163,16 +1174,18 @@
       ],
       "published_date": "01/31/2019",
       "summary_url": "https://ibis.doh.nm.gov/indicator/summary/BirthMomHS.html",
-      "measure_title": "births per 100,000",
-      "unit_label": "births per 100,000",
-      "short_unit": "per 100k",
-      "rate_base": 100000,
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
       "higher_is_better": true,
       "keywords": "baby infant maternal ob pregnancy prenatal teen",
       "total_views": 3,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -1206,16 +1219,18 @@
       ],
       "published_date": "07/31/2024",
       "summary_url": "https://ibis.doh.nm.gov/indicator/summary/EnvHlthCOPoisHosp.html",
-      "measure_title": "hospitalizations per 10,000",
-      "unit_label": "hospitalizations per 10,000",
-      "short_unit": "per 10k",
-      "rate_base": 10000,
+      "measure_title": "hospitalizations per 100,000",
+      "unit_label": "hospitalizations per 100,000",
+      "short_unit": "per 100k",
+      "rate_base": 100000,
       "higher_is_better": false,
       "keywords": "",
       "total_views": 2,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -1228,16 +1243,18 @@
       ],
       "published_date": "03/27/2021",
       "summary_url": "https://ibis.doh.nm.gov/indicator/summary/CardioVasDiseaseHighBP.html",
-      "measure_title": "events per 100,000",
-      "unit_label": "events per 100,000",
-      "short_unit": "per 100k",
-      "rate_base": 100000,
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
       "higher_is_better": false,
       "keywords": "blood pressure cardiovascular chd hypertension stroke",
       "total_views": 7,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -1257,9 +1274,11 @@
       "higher_is_better": false,
       "keywords": "blood pressure cardiovascular chd hypertension stroke",
       "total_views": 2,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -1279,9 +1298,11 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 7,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -1300,9 +1321,11 @@
       "higher_is_better": false,
       "keywords": "blood pressure cardiovascular chd hypertension stroke",
       "total_views": 6,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -1322,9 +1345,11 @@
       "higher_is_better": false,
       "keywords": "blood pressure cardiovascular chd hypertension stroke",
       "total_views": 10,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -1336,16 +1361,18 @@
       ],
       "published_date": "09/05/2025",
       "summary_url": "https://ibis.doh.nm.gov/indicator/summary/ChildAbuse.html",
-      "measure_title": "events per 100,000",
-      "unit_label": "events per 100,000",
-      "short_unit": "per 100k",
-      "rate_base": 100000,
+      "measure_title": "events per 1,000",
+      "unit_label": "events per 1,000",
+      "short_unit": "per 1k",
+      "rate_base": 1000,
       "higher_is_better": false,
       "keywords": "",
       "total_views": 2,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -1366,9 +1393,11 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 3,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -1388,9 +1417,11 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 5,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -1452,9 +1483,11 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 12,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -1489,16 +1522,18 @@
       ],
       "published_date": "07/10/2025",
       "summary_url": "https://ibis.doh.nm.gov/indicator/summary/FoodInsec.html",
-      "measure_title": "events per 100,000",
-      "unit_label": "events per 100,000",
-      "short_unit": "per 100k",
-      "rate_base": 100000,
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
       "higher_is_better": false,
       "keywords": "",
       "total_views": 3,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -1508,16 +1543,18 @@
       "data_sources": [],
       "published_date": "07/10/2025",
       "summary_url": "https://ibis.doh.nm.gov/indicator/summary/FoodInsecChild.html",
-      "measure_title": "events per 100,000",
-      "unit_label": "events per 100,000",
-      "short_unit": "per 100k",
-      "rate_base": 100000,
+      "measure_title": "events per 1,000",
+      "unit_label": "events per 1,000",
+      "short_unit": "per 1k",
+      "rate_base": 1000,
       "higher_is_better": false,
       "keywords": "",
       "total_views": 3,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -1537,9 +1574,11 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 12,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -1559,9 +1598,11 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 2,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -1638,16 +1679,18 @@
       ],
       "published_date": "11/19/2020",
       "summary_url": "https://ibis.doh.nm.gov/indicator/summary/HlthCarePriCareProviders.html",
-      "measure_title": "events per 100,000",
-      "unit_label": "events per 100,000",
-      "short_unit": "per 100k",
-      "rate_base": 100000,
+      "measure_title": "events per 1,000",
+      "unit_label": "events per 1,000",
+      "short_unit": "per 1k",
+      "rate_base": 1000,
       "higher_is_better": false,
       "keywords": "",
       "total_views": 2,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -1660,16 +1703,18 @@
       ],
       "published_date": "11/02/2023",
       "summary_url": "https://ibis.doh.nm.gov/indicator/summary/HlthCarePriProv.html",
-      "measure_title": "events per 100,000",
-      "unit_label": "events per 100,000",
-      "short_unit": "per 100k",
-      "rate_base": 100000,
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
       "higher_is_better": false,
       "keywords": "",
       "total_views": 6,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -1682,16 +1727,18 @@
       ],
       "published_date": "09/03/2025",
       "summary_url": "https://ibis.doh.nm.gov/indicator/summary/HlthCareAccessMedCost.html",
-      "measure_title": "events per 100,000",
-      "unit_label": "events per 100,000",
-      "short_unit": "per 100k",
-      "rate_base": 100000,
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
       "higher_is_better": false,
       "keywords": "",
       "total_views": 9,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -1726,16 +1773,18 @@
       ],
       "published_date": "08/01/2025",
       "summary_url": "https://ibis.doh.nm.gov/indicator/summary/HlthInsurCensus.html",
-      "measure_title": "events per 100,000",
-      "unit_label": "events per 100,000",
-      "short_unit": "per 100k",
-      "rate_base": 100000,
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
       "higher_is_better": false,
       "keywords": "",
       "total_views": 3,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -1747,16 +1796,18 @@
       ],
       "published_date": "08/01/2025",
       "summary_url": "https://ibis.doh.nm.gov/indicator/summary/HlthInsurCensusChild.html",
-      "measure_title": "events per 100,000",
-      "unit_label": "events per 100,000",
-      "short_unit": "per 100k",
-      "rate_base": 100000,
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
       "higher_is_better": false,
       "keywords": "",
       "total_views": 3,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -1769,8 +1820,8 @@
       ],
       "published_date": "02/06/2019",
       "summary_url": "https://ibis.doh.nm.gov/indicator/summary/Homicide.html",
-      "measure_title": "events per 100,000",
-      "unit_label": "events per 100,000",
+      "measure_title": "deaths per 100,000",
+      "unit_label": "deaths per 100,000",
       "short_unit": "per 100k",
       "rate_base": 100000,
       "higher_is_better": false,
@@ -2618,9 +2669,11 @@
       "higher_is_better": false,
       "keywords": "fentanyl heroin meth opioid overdose poisoning substance",
       "total_views": 2,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -3029,16 +3082,18 @@
       ],
       "published_date": "04/29/2021",
       "summary_url": "https://ibis.doh.nm.gov/indicator/summary/HSGraduation.html",
-      "measure_title": "events per 100,000",
-      "unit_label": "events per 100,000",
-      "short_unit": "per 100k",
-      "rate_base": 100000,
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
       "higher_is_better": true,
       "keywords": "",
       "total_views": 5,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -3095,16 +3150,18 @@
       ],
       "published_date": "07/21/2022",
       "summary_url": "https://ibis.doh.nm.gov/indicator/summary/BirthTeen.html",
-      "measure_title": "births per 100,000",
-      "unit_label": "births per 100,000",
-      "short_unit": "per 100k",
-      "rate_base": 100000,
+      "measure_title": "births per 1,000",
+      "unit_label": "births per 1,000",
+      "short_unit": "per 1k",
+      "rate_base": 1000,
       "higher_is_better": false,
       "keywords": "baby infant maternal ob pregnancy prenatal teen",
       "total_views": 10,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -3315,9 +3372,11 @@
       "higher_is_better": false,
       "keywords": "fentanyl heroin meth opioid overdose poisoning substance",
       "total_views": 3,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -3358,9 +3417,11 @@
       "higher_is_better": false,
       "keywords": "fentanyl heroin meth opioid overdose poisoning substance",
       "total_views": 2,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -3444,9 +3505,11 @@
       "higher_is_better": false,
       "keywords": "fentanyl heroin meth opioid overdose poisoning substance",
       "total_views": 2,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -3465,9 +3528,11 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 3,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     }
   ]
