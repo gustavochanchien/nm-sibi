@@ -1,9 +1,9 @@
 {
   "source": "NM-IBIS (https://ibis.doh.nm.gov/)",
   "total_indicators": 153,
-  "ready_indicators": 65,
+  "ready_indicators": 97,
   "total_views": 870,
-  "harvested_views": 180,
+  "harvested_views": 225,
   "indicators": [
     {
       "name": "AlcoholRelatedDthLiver",
@@ -1869,9 +1869,11 @@
       "higher_is_better": true,
       "keywords": "",
       "total_views": 4,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -1884,16 +1886,18 @@
       ],
       "published_date": "02/17/2020",
       "summary_url": "https://ibis.doh.nm.gov/indicator/summary/ImmunPneumoAdult.html",
-      "measure_title": "events per 100,000",
-      "unit_label": "events per 100,000",
-      "short_unit": "per 100k",
-      "rate_base": 100000,
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
       "higher_is_better": true,
       "keywords": "",
       "total_views": 4,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -1913,9 +1917,11 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 9,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -1959,7 +1965,7 @@
       "harvested_views": 0,
       "dimensions": [],
       "is_ready": false,
-      "upstream_unavailable": false
+      "upstream_unavailable": true
     },
     {
       "name": "InjuryMVCDeath",
@@ -1978,9 +1984,11 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 8,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -2022,9 +2030,11 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 3,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -2043,9 +2053,11 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 4,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -2057,16 +2069,18 @@
       ],
       "published_date": "11/02/2015",
       "summary_url": "https://ibis.doh.nm.gov/indicator/summary/InjurySexViol.html",
-      "measure_title": "events per 100,000",
-      "unit_label": "events per 100,000",
+      "measure_title": "cases per 100,000",
+      "unit_label": "cases per 100,000",
       "short_unit": "per 100k",
       "rate_base": 100000,
       "higher_is_better": false,
       "keywords": "",
       "total_views": 1,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -2100,16 +2114,18 @@
       ],
       "published_date": "11/27/2020",
       "summary_url": "https://ibis.doh.nm.gov/indicator/summary/InjuryTBIED.html",
-      "measure_title": "ED visits per 100,000",
-      "unit_label": "ED visits per 100,000",
-      "short_unit": "per 100k",
-      "rate_base": 100000,
+      "measure_title": "ED visits per 10,000",
+      "unit_label": "ED visits per 10,000",
+      "short_unit": "per 10k",
+      "rate_base": 10000,
       "higher_is_better": false,
       "keywords": "",
       "total_views": 2,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -2128,9 +2144,11 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 2,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -2150,9 +2168,11 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 12,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -2171,9 +2191,11 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 5,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -2238,9 +2260,11 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 4,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -2252,16 +2276,18 @@
       ],
       "published_date": "09/09/2015",
       "summary_url": "https://ibis.doh.nm.gov/indicator/summary/LiteracyAdult.html",
-      "measure_title": "events per 100,000",
-      "unit_label": "events per 100,000",
-      "short_unit": "per 100k",
-      "rate_base": 100000,
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
       "higher_is_better": false,
       "keywords": "",
       "total_views": 1,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -2274,16 +2300,18 @@
       ],
       "published_date": "01/31/2019",
       "summary_url": "https://ibis.doh.nm.gov/indicator/summary/MedicaidEnroll.html",
-      "measure_title": "events per 100,000",
-      "unit_label": "events per 100,000",
-      "short_unit": "per 100k",
-      "rate_base": 100000,
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
       "higher_is_better": false,
       "keywords": "",
       "total_views": 3,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -2302,9 +2330,11 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 8,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -2324,9 +2354,11 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 10,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -2345,9 +2377,11 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 8,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -2387,9 +2421,11 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 5,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -2409,9 +2445,11 @@
       "higher_is_better": false,
       "keywords": "behavioral depression mental health self-harm",
       "total_views": 8,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -2431,9 +2469,11 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 9,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -2453,9 +2493,11 @@
       "higher_is_better": false,
       "keywords": "behavioral depression mental health self-harm",
       "total_views": 8,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -2474,9 +2516,11 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 8,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -2496,9 +2540,11 @@
       "higher_is_better": false,
       "keywords": "behavioral depression mental health self-harm",
       "total_views": 7,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -2518,9 +2564,11 @@
       "higher_is_better": false,
       "keywords": "behavioral depression mental health self-harm",
       "total_views": 8,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -2539,9 +2587,11 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 19,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -2619,16 +2669,18 @@
       ],
       "published_date": "01/08/2019",
       "summary_url": "https://ibis.doh.nm.gov/indicator/summary/NutriYouthFruitVeg.html",
-      "measure_title": "events per 100,000",
-      "unit_label": "events per 100,000",
-      "short_unit": "per 100k",
-      "rate_base": 100000,
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
       "higher_is_better": false,
       "keywords": "",
       "total_views": 4,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -2641,16 +2693,18 @@
       ],
       "published_date": "11/02/2023",
       "summary_url": "https://ibis.doh.nm.gov/indicator/summary/NutriAdultFruitVeg.html",
-      "measure_title": "events per 100,000",
-      "unit_label": "events per 100,000",
-      "short_unit": "per 100k",
-      "rate_base": 100000,
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
       "higher_is_better": true,
       "keywords": "",
       "total_views": 4,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -2686,16 +2740,18 @@
       ],
       "published_date": "09/04/2025",
       "summary_url": "https://ibis.doh.nm.gov/indicator/summary/OralHlthDentVisit.html",
-      "measure_title": "events per 100,000",
-      "unit_label": "events per 100,000",
-      "short_unit": "per 100k",
-      "rate_base": 100000,
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
       "higher_is_better": true,
       "keywords": "",
       "total_views": 10,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -2708,16 +2764,18 @@
       ],
       "published_date": "02/17/2020",
       "summary_url": "https://ibis.doh.nm.gov/indicator/summary/OralHlthToothRetention.html",
-      "measure_title": "events per 100,000",
-      "unit_label": "events per 100,000",
-      "short_unit": "per 100k",
-      "rate_base": 100000,
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
       "higher_is_better": false,
       "keywords": "",
       "total_views": 10,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -2738,9 +2796,11 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 4,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -2782,9 +2842,11 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 7,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -2843,16 +2905,18 @@
       ],
       "published_date": "03/04/2022",
       "summary_url": "https://ibis.doh.nm.gov/indicator/summary/PopDemoAge0_17.html",
-      "measure_title": "events per 100,000",
-      "unit_label": "events per 100,000",
-      "short_unit": "per 100k",
-      "rate_base": 100000,
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
       "higher_is_better": false,
       "keywords": "",
       "total_views": 5,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "county"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
