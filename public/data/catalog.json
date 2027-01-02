@@ -1,9 +1,9 @@
 {
   "source": "NM-IBIS (https://ibis.doh.nm.gov/)",
   "total_indicators": 153,
-  "ready_indicators": 115,
+  "ready_indicators": 124,
   "total_views": 870,
-  "harvested_views": 270,
+  "harvested_views": 315,
   "indicators": [
     {
       "name": "AlcoholRelatedDthLiver",
@@ -1234,9 +1234,10 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 2,
-      "harvested_views": 1,
+      "harvested_views": 2,
       "dimensions": [
-        "county"
+        "county",
+        "year"
       ],
       "is_ready": true,
       "upstream_unavailable": false
@@ -1449,16 +1450,18 @@
       ],
       "published_date": "04/09/2021",
       "summary_url": "https://ibis.doh.nm.gov/indicator/summary/ContracepMeth.html",
-      "measure_title": "events per 100,000",
-      "unit_label": "events per 100,000",
-      "short_unit": "per 100k",
-      "rate_base": 100000,
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
       "higher_is_better": false,
       "keywords": "",
       "total_views": 2,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "year"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -1499,9 +1502,10 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 12,
-      "harvested_views": 1,
+      "harvested_views": 3,
       "dimensions": [
-        "county"
+        "county",
+        "year"
       ],
       "is_ready": true,
       "upstream_unavailable": false
@@ -1523,9 +1527,11 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 5,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "year"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -1545,9 +1551,10 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 3,
-      "harvested_views": 1,
+      "harvested_views": 2,
       "dimensions": [
-        "county"
+        "county",
+        "year"
       ],
       "is_ready": true,
       "upstream_unavailable": false
@@ -1566,9 +1573,10 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 3,
-      "harvested_views": 1,
+      "harvested_views": 2,
       "dimensions": [
-        "county"
+        "county",
+        "year"
       ],
       "is_ready": true,
       "upstream_unavailable": false
@@ -1583,16 +1591,17 @@
       ],
       "published_date": "04/08/2022",
       "summary_url": "https://ibis.doh.nm.gov/indicator/summary/GenHlth.html",
-      "measure_title": "events per 100,000",
-      "unit_label": "events per 100,000",
-      "short_unit": "per 100k",
-      "rate_base": 100000,
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
       "higher_is_better": false,
       "keywords": "",
       "total_views": 12,
-      "harvested_views": 1,
+      "harvested_views": 3,
       "dimensions": [
-        "county"
+        "county",
+        "year"
       ],
       "is_ready": true,
       "upstream_unavailable": false
@@ -1614,9 +1623,10 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 2,
-      "harvested_views": 1,
+      "harvested_views": 2,
       "dimensions": [
-        "county"
+        "county",
+        "year"
       ],
       "is_ready": true,
       "upstream_unavailable": false
@@ -1637,9 +1647,11 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 2,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "year"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -1726,9 +1738,10 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 6,
-      "harvested_views": 1,
+      "harvested_views": 3,
       "dimensions": [
-        "county"
+        "county",
+        "year"
       ],
       "is_ready": true,
       "upstream_unavailable": false
@@ -1750,9 +1763,10 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 9,
-      "harvested_views": 1,
+      "harvested_views": 2,
       "dimensions": [
-        "county"
+        "county",
+        "year"
       ],
       "is_ready": true,
       "upstream_unavailable": false
@@ -1796,9 +1810,10 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 3,
-      "harvested_views": 1,
+      "harvested_views": 2,
       "dimensions": [
-        "county"
+        "county",
+        "year"
       ],
       "is_ready": true,
       "upstream_unavailable": false
@@ -1819,9 +1834,10 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 3,
-      "harvested_views": 1,
+      "harvested_views": 2,
       "dimensions": [
-        "county"
+        "county",
+        "year"
       ],
       "is_ready": true,
       "upstream_unavailable": false
@@ -1843,9 +1859,11 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 15,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 4,
+      "dimensions": [
+        "year"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -1857,16 +1875,18 @@
       ],
       "published_date": "02/17/2020",
       "summary_url": "https://ibis.doh.nm.gov/indicator/summary/Immun431331.html",
-      "measure_title": "events per 100,000",
-      "unit_label": "events per 100,000",
-      "short_unit": "per 100k",
-      "rate_base": 100000,
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
       "higher_is_better": true,
       "keywords": "",
       "total_views": 1,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "year"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -1878,16 +1898,17 @@
       ],
       "published_date": "02/17/2020",
       "summary_url": "https://ibis.doh.nm.gov/indicator/summary/ImmunInfluenzaAdult.html",
-      "measure_title": "events per 100,000",
-      "unit_label": "events per 100,000",
-      "short_unit": "per 100k",
-      "rate_base": 100000,
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
       "higher_is_better": true,
       "keywords": "",
       "total_views": 4,
-      "harvested_views": 1,
+      "harvested_views": 2,
       "dimensions": [
-        "county"
+        "county",
+        "year"
       ],
       "is_ready": true,
       "upstream_unavailable": false
@@ -1909,9 +1930,10 @@
       "higher_is_better": true,
       "keywords": "",
       "total_views": 4,
-      "harvested_views": 1,
+      "harvested_views": 2,
       "dimensions": [
-        "county"
+        "county",
+        "year"
       ],
       "is_ready": true,
       "upstream_unavailable": false
@@ -1933,9 +1955,10 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 9,
-      "harvested_views": 1,
+      "harvested_views": 3,
       "dimensions": [
-        "county"
+        "county",
+        "year"
       ],
       "is_ready": true,
       "upstream_unavailable": false
@@ -1957,9 +1980,11 @@
       "higher_is_better": false,
       "keywords": "",
       "total_views": 11,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 3,
+      "dimensions": [
+        "year"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -2741,9 +2766,10 @@
       "higher_is_better": false,
       "keywords": "fentanyl heroin meth opioid overdose poisoning substance",
       "total_views": 2,
-      "harvested_views": 1,
+      "harvested_views": 2,
       "dimensions": [
-        "county"
+        "county",
+        "year"
       ],
       "is_ready": true,
       "upstream_unavailable": false
@@ -3181,9 +3207,10 @@
       "higher_is_better": true,
       "keywords": "",
       "total_views": 5,
-      "harvested_views": 1,
+      "harvested_views": 2,
       "dimensions": [
-        "county"
+        "county",
+        "year"
       ],
       "is_ready": true,
       "upstream_unavailable": false
@@ -3476,16 +3503,17 @@
       ],
       "published_date": "05/28/2021",
       "summary_url": "https://ibis.doh.nm.gov/indicator/summary/DrugUseYouthCocaine.html",
-      "measure_title": "events per 100,000",
-      "unit_label": "events per 100,000",
-      "short_unit": "per 100k",
-      "rate_base": 100000,
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
       "higher_is_better": false,
       "keywords": "fentanyl heroin meth opioid overdose poisoning substance",
       "total_views": 3,
-      "harvested_views": 1,
+      "harvested_views": 2,
       "dimensions": [
-        "county"
+        "county",
+        "year"
       ],
       "is_ready": true,
       "upstream_unavailable": false
@@ -3506,9 +3534,11 @@
       "higher_is_better": false,
       "keywords": "fentanyl heroin meth opioid overdose poisoning substance",
       "total_views": 1,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "year"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -3521,16 +3551,17 @@
       ],
       "published_date": "05/28/2021",
       "summary_url": "https://ibis.doh.nm.gov/indicator/summary/DrugUseYouthInhalant.html",
-      "measure_title": "events per 100,000",
-      "unit_label": "events per 100,000",
-      "short_unit": "per 100k",
-      "rate_base": 100000,
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
       "higher_is_better": false,
       "keywords": "fentanyl heroin meth opioid overdose poisoning substance",
       "total_views": 2,
-      "harvested_views": 1,
+      "harvested_views": 2,
       "dimensions": [
-        "county"
+        "county",
+        "year"
       ],
       "is_ready": true,
       "upstream_unavailable": false
@@ -3545,16 +3576,18 @@
       ],
       "published_date": "05/28/2021",
       "summary_url": "https://ibis.doh.nm.gov/indicator/summary/DrugUseYouthMarij.html",
-      "measure_title": "events per 100,000",
-      "unit_label": "events per 100,000",
-      "short_unit": "per 100k",
-      "rate_base": 100000,
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
       "higher_is_better": false,
       "keywords": "fentanyl heroin meth opioid overdose poisoning substance",
       "total_views": 1,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "year"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -3567,16 +3600,18 @@
       ],
       "published_date": "12/19/2018",
       "summary_url": "https://ibis.doh.nm.gov/indicator/summary/DrugUseYouthMeth.html",
-      "measure_title": "events per 100,000",
-      "unit_label": "events per 100,000",
-      "short_unit": "per 100k",
-      "rate_base": 100000,
+      "measure_title": "% of population",
+      "unit_label": "% of population",
+      "short_unit": "%",
+      "rate_base": 100,
       "higher_is_better": false,
       "keywords": "fentanyl heroin meth opioid overdose poisoning substance",
       "total_views": 1,
-      "harvested_views": 0,
-      "dimensions": [],
-      "is_ready": false,
+      "harvested_views": 1,
+      "dimensions": [
+        "year"
+      ],
+      "is_ready": true,
       "upstream_unavailable": false
     },
     {
@@ -3618,9 +3653,10 @@
       "higher_is_better": false,
       "keywords": "fentanyl heroin meth opioid overdose poisoning substance",
       "total_views": 2,
-      "harvested_views": 1,
+      "harvested_views": 2,
       "dimensions": [
-        "county"
+        "county",
+        "year"
       ],
       "is_ready": true,
       "upstream_unavailable": false
